@@ -33,6 +33,7 @@
 - [Agent instruction audit and migration](research/2026-12-10-agent-instruction-audit.md)
 - [Knowledge index audit](research/2026-12-10-knowledge-index-audit.md)
 - [Machine and contract audit](research/2026-12-10-machine-and-contract-audit.md)
+- [Subsystem contract editorial audit](research/2026-12-10-subsystem-contract-editorial-audit.md)
 - [Validation](../validation/README.md)
 - [Templates](../templates/README.md)
 - [Examples](../examples/README.md)

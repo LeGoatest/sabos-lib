@@ -4,6 +4,10 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ## [Unreleased]
 
+### Changed
+
+- Recorded a controlled editorial pass covering ten subsystem contracts and proposals across seven knowledge systems.
+
 ### Fixed
 
 - Recorded machine-record reference and YAML serialization audits, and a controlled editorial review of agent-operation contracts.

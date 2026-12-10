@@ -6,11 +6,11 @@
 
 ## Requirement
 
-Every material metric used by SEObasic MUST be interpretable from its name plus sufficient context to determine what was actually measured.
+Every material SEObasic metric MUST include a name and enough context to determine what was measured.
 
 At minimum, a metric definition MUST preserve the dimensions necessary to avoid semantic ambiguity, including source/provider, scope, time window, and formula or provider definition when the metric is not self-evident.
 
-Metrics MUST NOT be renamed or aggregated in a way that causes materially different measurements to appear equivalent.
+Agents and implementations MUST NOT rename or aggregate metrics in a way that makes materially different measurements appear equivalent.
 
 ## Metric-family separation
 
@@ -51,7 +51,7 @@ metric:
   limitations: <notes-or-null>
 ```
 
-The exact schema may differ by implementation. The contract is semantic, not tied to YAML.
+The schema may differ by implementation. The contract governs metric semantics, not YAML serialization.
 
 ## Ranking rules
 

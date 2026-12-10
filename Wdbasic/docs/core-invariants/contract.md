@@ -3,7 +3,7 @@
 > **Status:** Binding router contract  
 > **Primary authority:** [`README.md`](README.md)
 
-This contract routes WDBASIC v2.1 through its four-domain model rather than duplicating technology, content-strategy, and evaluation rules in one monolithic document.
+This contract routes WDBASIC v2.1 through its four-domain model. It avoids duplicating technology, content-strategy, and evaluation rules.
 
 ## 1. Core obligations
 
@@ -43,7 +43,7 @@ The standards/evidence registry is [`measurable-evidence/standards.md`](measurab
 
 ## 6. Exceptions
 
-An exception records the rule bypassed, reason, scope, accessibility/security/privacy/search/performance impact as applicable, owner, review condition, fallback, and remediation path.
+An exception records the bypassed rule, reason, scope, owner, review condition, fallback, and remediation path. Record accessibility, security, privacy, search, and performance impacts as applicable.
 
 An exception cannot falsify an external conformance claim, erase a known invariant failure, create false evidence, or turn untrusted client state into a trusted security boundary.
 

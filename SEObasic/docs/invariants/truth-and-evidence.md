@@ -10,11 +10,11 @@ SEObasic outputs MUST represent services, locations, people, organizations, revi
 
 Agents and implementations MUST NOT fabricate or silently strengthen evidence to make content, structured data, local listings, campaigns, reports, examples, or recommendations appear more authoritative or successful.
 
-When a claim depends on evidence, the evidence type SHOULD remain distinguishable when that distinction affects interpretation.
+When the evidence type affects interpretation of a claim, that type SHOULD remain distinguishable.
 
 ## Rationale
 
-Search visibility, local presence, social/community trust, paid campaign decisions, and YouTube/content strategy become unreliable when the underlying claims are invented or when weak evidence is presented as certainty.
+Invented claims or weak evidence presented as certainty undermine search visibility, local presence, social and community trust, paid campaign decisions, and YouTube and content strategy.
 
 SEObasic therefore treats truthfulness as a cross-channel invariant rather than a platform-specific optimization tactic.
 

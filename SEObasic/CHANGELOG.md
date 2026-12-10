@@ -72,6 +72,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Changed
 
+- Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.
+
 - Routed publishable website-copy work through the new source-of-truth strategy and synchronized `SEObasic/AGENTS.md`, content-strategy `AGENTS.md`, content rules, validation checks, and the machine-interface review date so agents must reject fabricated facts, unresolved placeholders, token-swapped location/service pages, and accidental boilerplate.
 - Reorganized SEObasic long-form knowledge by role: `invariants/`, `evaluation/`, `strategies/`, `surfaces/`, `evidence/`, `measurement/`, and `terminology/`, so the tree answers what must remain true, what is evaluated, what is deliberately done, where behavior varies, why a claim is believed, how outcomes are defined, and what terms mean.
 - Migrated the former `contracts/` material into cross-domain `invariants/`; content/discovery/entity/on-page guidance into `strategies/`; owned-web, technical, local/maps, social, paid, YouTube, and generative-access mechanics into `surfaces/`; research/platform-guidance/practitioner-position/historical material into `evidence/`; and glossaries into `terminology/`.

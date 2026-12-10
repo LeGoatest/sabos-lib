@@ -78,6 +78,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Changed
 
+- Aligned five SEObasic and WDBASIC contracts with DOCbasic; recorded the ten-document editorial pass.
+
 - Aligned five subsystem contracts and proposals with DOCbasic editorial guidance without changing requirements.
 
 - Audited WDBASIC after its v2.1 four-domain migration and aligned the root `README.md` and `AGENTS.md` with the current WDBASIC version and canonical authority paths; repaired the relocated binding implementation-agent contract without changing WDBASIC semantics.

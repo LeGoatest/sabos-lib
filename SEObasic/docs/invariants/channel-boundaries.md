@@ -6,7 +6,7 @@
 
 ## Requirement
 
-SEObasic channels MAY share strategy, source material, entities, offers, proof, and conversion objectives, but channel-specific behavior MUST remain governed by the mechanics, evidence, policies, and audience context of that channel.
+SEObasic channels MAY share strategy, source material, entities, offers, proof, and conversion objectives. Channel-specific behavior MUST remain governed by the mechanics, evidence, policies, and audience context of that channel.
 
 Agents MUST NOT copy tactics or platform assumptions from one channel into another without checking applicability.
 
@@ -24,7 +24,7 @@ These roles are defaults for reasoning, not claims that every project must use e
 
 ## Rationale
 
-A common failure in multi-channel marketing is assuming that because content or an idea is reusable, the implementation mechanics are also reusable. This creates poor platform fit, misleading measurement, and drift in business identity or conversion intent.
+Reusable content or ideas do not establish that implementation mechanics are reusable across channels. This creates poor platform fit, misleading measurement, and drift in business identity or conversion intent.
 
 ## Validation
 

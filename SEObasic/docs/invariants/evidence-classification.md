@@ -6,7 +6,7 @@
 
 ## Requirement
 
-Material SEObasic claims MUST preserve enough provenance to distinguish **what is being claimed, who or what the claim applies to, what evidence supports it, and how strongly that evidence can be generalized**.
+Material SEObasic claims MUST preserve enough provenance to identify **the claim, its scope, its supporting evidence, and the limits of generalization**.
 
 A document-level label such as `research`, `standard`, `platform guidance`, or `practitioner position` does **not** automatically classify every claim inside that document.
 
@@ -43,7 +43,7 @@ claim:
   limitations: <scope-or-rollout-notes>
 ```
 
-The exact implementation does not need to use YAML. The semantic fields are what matter.
+Preserve the semantic fields. The implementation does not need to use YAML.
 
 ### Consumer-specific status rule
 
@@ -84,7 +84,7 @@ research:
 
 ### Publication-status rule
 
-A record labeled `preprint` MUST be checked for a subsequent peer-reviewed publication before its review/verification date is advanced.
+Before advancing a `preprint` record's review or verification date, authors MUST check for subsequent peer-reviewed publication.
 
 When both a preprint and peer-reviewed version exist, use the peer-reviewed publication as the publication-status authority while retaining the preprint when useful for manuscript access or version history.
 
