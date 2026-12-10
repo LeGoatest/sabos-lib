@@ -67,11 +67,11 @@ The following resources are informative and do not independently establish produ
 
 WDBASIC may turn selected informative guidance into binding WDBASIC requirements. That does not convert the source Note into a W3C Recommendation or WCAG success criterion.
 
-[`compliance/accessibility-maturity.md`](compliance/accessibility-maturity.md) governs organizational maturity records and keeps them separate from product conformance.
+[`../accessibility/compliance/accessibility-maturity.md`](../accessibility/compliance/accessibility-maturity.md) governs organizational maturity records and keeps them separate from product conformance.
 
 ## 5. Non-web software and documents
 
-[`non-web-accessibility.md`](non-web-accessibility.md) governs native software, hybrid shells, custom viewers, and exported documents.
+[`../accessibility/non-web-accessibility.md`](../accessibility/non-web-accessibility.md) governs native software, hybrid shells, custom viewers, and exported documents.
 
 WCAG2ICT is informative guidance. A project must separately identify any applicable:
 
@@ -87,7 +87,7 @@ WCAG2Mobile is draft informative guidance for applying WCAG 2.2 concepts to nati
 
 ## 6. ACT test rules
 
-Reusable test rules and procedures follow [`compliance/act-rule-template.md`](compliance/act-rule-template.md).
+Reusable test rules and procedures follow [`../accessibility/compliance/act-rule-template.md`](../accessibility/compliance/act-rule-template.md).
 
 ACT Rules Format 1.1 supports transparent and repeatable automated and manual rules. A tool result is not durable evidence unless the project can identify:
 
@@ -202,7 +202,7 @@ Use `evaluated-nonconformant` for an evaluated scope with ordinary known failure
 
 Accessibility maturity describes the organization's repeatable ability to create and sustain accessible outcomes. It does not prove product conformance.
 
-Use [`compliance/accessibility-maturity.md`](compliance/accessibility-maturity.md) to assess:
+Use [`../accessibility/compliance/accessibility-maturity.md`](../accessibility/compliance/accessibility-maturity.md) to assess:
 
 - Communications.
 - ICT development lifecycle.

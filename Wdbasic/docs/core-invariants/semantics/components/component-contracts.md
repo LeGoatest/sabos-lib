@@ -4,7 +4,7 @@
 > **Core entry point:** [`../README.md`](../README.md)  
 > **Architecture dependency:** [`../architecture_rules.md`](../architecture_rules.md)  
 > **Accessibility dependency:** [`../tokens/accessibility.md`](../tokens/accessibility.md)  
-> **Cognitive dependency:** [`../cognitive-accessibility.md`](../cognitive-accessibility.md)  
+> **Cognitive dependency:** [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md)  
 > **Form dependency:** [`../forms/README.md`](../forms/README.md)  
 > **Form validation dependency:** [`../forms/validation.md`](../forms/validation.md)  
 > **Form security dependency:** [`../forms/security.md`](../forms/security.md)
@@ -157,7 +157,7 @@ JavaScript may toggle state classes and attributes; it may not own component app
 - Validation styles consume semantic field, error, warning, pending, disabled, and success roles.
 - Styling must not be the only representation of invalid, required, selected, disabled, or destructive state.
 
-The repository-specific organization pattern is defined in [`../../docs/TAILWIND_PATTERN.md`](../../docs/TAILWIND_PATTERN.md).
+The repository-specific organization pattern is defined in [`../../../../../TCbasic/docs/references/tailwind-hard-pattern.md`](../../../../../TCbasic/docs/references/tailwind-hard-pattern.md).
 
 ## 6. Server rendering
 
@@ -276,7 +276,7 @@ For every interactive or semantically complex shared component, define the expec
 
 Validate the computed result in supported browsers and assistive technologies. DOM inspection alone is insufficient for custom elements, shadow DOM, canvas, SVG, native wrappers, or browser-specific semantics.
 
-Draft accessibility-API mapping documents may inform debugging but must be represented according to [`../STANDARDS.md`](../STANDARDS.md).
+Draft accessibility-API mapping documents may inform debugging but must be represented according to [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md).
 
 ## 10. HTMX fragment contract
 
@@ -338,7 +338,7 @@ See [`../tokens/accessibility.md`](../tokens/accessibility.md).
 
 ## 12. Cognitive clarity
 
-Components follow [`../cognitive-accessibility.md`](../cognitive-accessibility.md).
+Components follow [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md).
 
 They must:
 
@@ -628,7 +628,7 @@ Review applicable behavior under:
 - CAPTCHA provider failure where applicable.
 - Sensitive-value exposure in URLs, HTML, source maps, analytics, logs, and administrative viewers.
 
-Reusable procedures follow [`../compliance/act-rule-template.md`](../compliance/act-rule-template.md).
+Reusable procedures follow [`../../accessibility/compliance/act-rule-template.md`](../../accessibility/compliance/act-rule-template.md).
 
 ## 24. Review checklist
 

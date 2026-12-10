@@ -2,8 +2,8 @@
 
 > **Profile type:** Controlled exceptional-brand profile  
 > **Core entry point:** [`../README.md`](../README.md)  
-> **Token contracts:** [`../tokens/`](../tokens/)  
-> **Component contract:** [`../components/component-contracts.md`](../components/component-contracts.md)
+> **Token contracts:** [`../../core-invariants/semantics/tokens/`](../../core-invariants/semantics/tokens/)  
+> **Component contract:** [`../../core-invariants/semantics/components/component-contracts.md`](../../core-invariants/semantics/components/component-contracts.md)
 
 Use this profile when an established brand system, audience, or market position does not fit another approved profile.
 

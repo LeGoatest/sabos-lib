@@ -2,8 +2,8 @@
 
 > **Profile type:** Market-specific visual and conversion profile  
 > **Core entry point:** [`../README.md`](../README.md)  
-> **Token contracts:** [`../tokens/`](../tokens/)  
-> **Component contract:** [`../components/component-contracts.md`](../components/component-contracts.md)
+> **Token contracts:** [`../../core-invariants/semantics/tokens/`](../../core-invariants/semantics/tokens/)  
+> **Component contract:** [`../../core-invariants/semantics/components/component-contracts.md`](../../core-invariants/semantics/components/component-contracts.md)
 
 This profile applies to appointment-, estimate-, dispatch-, and project-based local service businesses such as exterior cleaning, flooring, restoration, HVAC, plumbing, electrical, landscaping, roofing, pest control, concrete, masonry, general contracting, and property maintenance.
 
@@ -66,7 +66,7 @@ danger:              #B91C1C
 focus:               #2563EB
 ```
 
-These values are starting points only. Every foreground/background combination must satisfy [`../tokens/accessibility.md`](../tokens/accessibility.md) and [`../tokens/semantic-colors.md`](../tokens/semantic-colors.md).
+These values are starting points only. Every foreground/background combination must satisfy [`../../core-invariants/semantics/tokens/accessibility.md`](../../core-invariants/semantics/tokens/accessibility.md) and [`../../core-invariants/semantics/tokens/semantic-colors.md`](../../core-invariants/semantics/tokens/semantic-colors.md).
 
 ## 4. Color use
 
@@ -235,7 +235,7 @@ Avoid generic `Learn more` labels when a specific destination label is available
 - Loading, empty, error, and success states.
 - Mobile sticky action bar when it does not obscure content.
 
-All components follow [`../components/component-contracts.md`](../components/component-contracts.md).
+All components follow [`../../core-invariants/semantics/components/component-contracts.md`](../../core-invariants/semantics/components/component-contracts.md).
 
 ## 13. Forms and conversion
 

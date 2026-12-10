@@ -2,7 +2,7 @@
 
 > **Purpose:** Public-facing statement template  
 > **Core entry point:** [`../README.md`](../README.md)  
-> **Standards registry:** [`../STANDARDS.md`](../STANDARDS.md)
+> **Standards registry:** [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md)
 
 Replace every placeholder. Remove inapplicable sections rather than publishing template instructions.
 

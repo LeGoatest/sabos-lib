@@ -299,7 +299,7 @@ Before a WCAG conformance result is `conformant`, verify:
 
 Use `evaluated-nonconformant` when ordinary first-party failures remain.
 
-Use a Statement of Partial Conformance only under the narrow third-party-content or language conditions defined in [`../STANDARDS.md`](../STANDARDS.md).
+Use a Statement of Partial Conformance only under the narrow third-party-content or language conditions defined in [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md).
 
 ## 16. Final report
 

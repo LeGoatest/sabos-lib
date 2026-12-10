@@ -6,7 +6,7 @@
 > **Form dependency:** [`../forms/README.md`](../forms/README.md)  
 > **Form validation dependency:** [`../forms/validation.md`](../forms/validation.md)  
 > **Form security dependency:** [`../forms/security.md`](../forms/security.md)  
-> **Non-web dependency:** [`../non-web-accessibility.md`](../non-web-accessibility.md)
+> **Non-web dependency:** [`../../accessibility/non-web-accessibility.md`](../../accessibility/non-web-accessibility.md)
 
 This contract governs HTML, fragments, templates, emails, exports, native-shell content, forms, and other output produced or transformed by an authoring tool.
 
@@ -206,7 +206,7 @@ Complex grids require documented keyboard, focus, selection, editing, validation
 
 ## 10. Media
 
-Generated media output must carry the applicable caption, transcript, description, control, and autoplay requirements from [`../media-accessibility.md`](../media-accessibility.md).
+Generated media output must carry the applicable caption, transcript, description, control, and autoplay requirements from [`../../accessibility/media-accessibility.md`](../../accessibility/media-accessibility.md).
 
 The tool must not publish media while required accessibility metadata is silently discarded.
 
@@ -230,7 +230,7 @@ See [`../internationalization.md`](../internationalization.md).
 
 ## 12. Cognitive clarity
 
-Generated pages, forms, workflows, emails, and documents follow [`../cognitive-accessibility.md`](../cognitive-accessibility.md).
+Generated pages, forms, workflows, emails, and documents follow [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md).
 
 Templates must not generate:
 
@@ -342,7 +342,7 @@ When a format cannot preserve required semantics or secure interactive behavior,
 
 ## 18. Native and hybrid output
 
-Content rendered inside Wails or another native shell follows [`../non-web-accessibility.md`](../non-web-accessibility.md).
+Content rendered inside Wails or another native shell follows [`../../accessibility/non-web-accessibility.md`](../../accessibility/non-web-accessibility.md).
 
 Verify:
 
@@ -379,7 +379,7 @@ Test generated output for:
 - Format-specific PDF, office, or EPUB accessibility.
 - Reader, viewer, browser, or platform limitations.
 
-Reusable checks follow [`../compliance/act-rule-template.md`](../compliance/act-rule-template.md).
+Reusable checks follow [`../../accessibility/compliance/act-rule-template.md`](../../accessibility/compliance/act-rule-template.md).
 
 ## 20. Output record
 

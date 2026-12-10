@@ -3,7 +3,7 @@
 > **Authority:** Binding when WDBASIC governs native software, hybrid shells, or non-web documents  
 > **Core entry point:** [`README.md`](README.md)  
 > **Web accessibility dependency:** [`tokens/accessibility.md`](tokens/accessibility.md)  
-> **Standards registry:** [`STANDARDS.md`](STANDARDS.md)
+> **Standards registry:** [`../measurable-evidence/standards.md`](../measurable-evidence/standards.md)
 
 This contract governs native desktop and mobile applications, hybrid applications using embedded web views, exported documents, and custom viewers or media players.
 
@@ -149,7 +149,7 @@ Camera, microphone, location, contacts, storage, notifications, motion, and biom
 - Understandable denial and recovery behavior.
 - A non-motion alternative where applicable.
 - No dependence on color, gesture precision, or transient instructions alone.
-- Privacy handling under [`security-and-privacy.md`](security-and-privacy.md).
+- Privacy handling under [`../security-privacy/security-and-privacy.md`](../security-privacy/security-and-privacy.md).
 
 A platform permission prompt must not be triggered before the user understands why access is requested.
 

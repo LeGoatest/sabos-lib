@@ -2,8 +2,8 @@
 
 > **Status:** Non-normative terminology reference  
 > **Glossary index:** [`README.md`](README.md)  
-> **Security contract:** [`../security-and-privacy.md`](../security-and-privacy.md)  
-> **Form security contract:** [`../forms/security.md`](../forms/security.md)  
+> **Security contract:** [`../../security-privacy/security-and-privacy.md`](../../security-privacy/security-and-privacy.md)  
+> **Form security contract:** [`../../semantics/forms/security.md`](../../semantics/forms/security.md)  
 > **Last reviewed:** 2026-08-01
 
 This glossary explains common web-security acronyms and terms used in WDBASIC and related implementation reviews. A definition does not create a control or establish security. Binding requirements remain in the linked WDBASIC contracts.
@@ -28,7 +28,7 @@ A term may span categories. The definition states the primary WDBASIC use.
 |---|---|---|---|---|
 | XSS | Cross-Site Scripting | Attack technique | Injection of executable browser content into a trusted application context. Common forms include stored, reflected, and DOM-based XSS. | Prevent with context-sensitive output encoding, safe DOM APIs, sanitization where rich content is allowed, and CSP as defense in depth. |
 | SQLi | SQL Injection | Attack technique | Injection of SQL syntax through application-controlled data so the database interprets attacker input as part of a query. | Use parameterized queries or safe ORM binding; validation alone is not sufficient. |
-| CSRF | Cross-Site Request Forgery | Attack technique | Causes an authenticated browser to submit an unintended state-changing request to a site that trusts the browser session. | Governed by [`../forms/security.md`](../forms/security.md): CSRF tokens, origin checks, Fetch Metadata, and `SameSite` defense in depth. |
+| CSRF | Cross-Site Request Forgery | Attack technique | Causes an authenticated browser to submit an unintended state-changing request to a site that trusts the browser session. | Governed by [`../../semantics/forms/security.md`](../../semantics/forms/security.md): CSRF tokens, origin checks, Fetch Metadata, and `SameSite` defense in depth. |
 | SSRF | Server-Side Request Forgery | Attack technique | Causes a server to make an unintended request, often to internal services, cloud metadata endpoints, or restricted networks. | Restrict destinations, protocols, redirects, DNS behavior, network egress, and response handling. |
 | XXE | XML External Entity | Weakness and attack technique | Abuse of XML external-entity processing to read files, trigger server-side requests, consume resources, or disclose data. | Disable unsafe external entities and use hardened parser settings. |
 | LFI | Local File Inclusion | Weakness and attack technique | Causes an application to include or read a local file through attacker-controlled path input. | Avoid dynamic file inclusion from request data; use server-controlled mappings and path containment. |

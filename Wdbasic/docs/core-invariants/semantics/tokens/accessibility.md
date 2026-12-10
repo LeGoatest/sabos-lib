@@ -2,9 +2,9 @@
 
 > **Authority:** Binding accessibility contract  
 > **Core entry point:** [`../README.md`](../README.md)  
-> **Standards registry:** [`../STANDARDS.md`](../STANDARDS.md)  
-> **Coverage matrix:** [`../compliance/wcag-2.2-aa-matrix.md`](../compliance/wcag-2.2-aa-matrix.md)  
-> **Cognitive contract:** [`../cognitive-accessibility.md`](../cognitive-accessibility.md)
+> **Standards registry:** [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md)  
+> **Coverage matrix:** [`../../accessibility/compliance/wcag-2.2-aa-matrix.md`](../../accessibility/compliance/wcag-2.2-aa-matrix.md)  
+> **Cognitive contract:** [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md)
 
 This contract governs accessibility semantics, keyboard behavior, focus, input methods, timing, authentication, dynamic announcements, forms, human verification, custom elements, media integration, and HTMX fragment accessibility.
 
@@ -56,7 +56,7 @@ Visual heading size does not determine heading level.
 - Decorative images are ignored by assistive technology.
 - Charts and diagrams provide text equivalents sufficient for the task.
 
-Media follows [`../media-accessibility.md`](../media-accessibility.md).
+Media follows [`../../accessibility/media-accessibility.md`](../../accessibility/media-accessibility.md).
 
 ## 4. Accessible names and label in name
 
@@ -77,7 +77,7 @@ Rules:
 - Links are understandable in context and preferably when listed independently.
 - Placeholder text is not a label.
 - Name computation is verified in the supported accessibility tree when custom elements, shadow DOM, SVG, canvas, or native wrappers are involved.
-- Draft accessible-name algorithms must not silently replace the stable baseline identified in [`../STANDARDS.md`](../STANDARDS.md).
+- Draft accessible-name algorithms must not silently replace the stable baseline identified in [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md).
 
 Speech-input users must be able to identify and invoke controls using their visible labels or an equivalent exposed command.
 
@@ -220,7 +220,7 @@ WDBASIC's preferred standalone target is at least `44 × 44` CSS pixels when lay
 - Help mechanisms repeated across pages remain in consistent relative order unless the user changes them.
 - Permission prompts, identity challenges, and external redirects are preceded by understandable context.
 
-See [`../cognitive-accessibility.md`](../cognitive-accessibility.md) for the broader clarity, memory, interruption, and recovery contract.
+See [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md) for the broader clarity, memory, interruption, and recovery contract.
 
 ## 14. Forms and redundant entry
 
@@ -329,7 +329,7 @@ Fragment replacements preserve `lang`, `dir`, translated labels, errors, status 
 
 ## 23. Native and non-web boundaries
 
-Native shells, embedded web views, custom viewers, and documents follow [`../non-web-accessibility.md`](../non-web-accessibility.md).
+Native shells, embedded web views, custom viewers, and documents follow [`../../accessibility/non-web-accessibility.md`](../../accessibility/non-web-accessibility.md).
 
 Web-content findings and native-platform findings must be recorded separately. Platform conventions and accessibility services remain part of the application scope.
 
@@ -337,10 +337,10 @@ Web-content findings and native-platform findings must be recorded separately. P
 
 Use:
 
-- [`../compliance/testing-methodology.md`](../compliance/testing-methodology.md)
-- [`../compliance/browser-at-matrix.md`](../compliance/browser-at-matrix.md)
-- [`../compliance/wcag-2.2-aa-matrix.md`](../compliance/wcag-2.2-aa-matrix.md)
-- [`../compliance/act-rule-template.md`](../compliance/act-rule-template.md)
+- [`../../accessibility/compliance/testing-methodology.md`](../../accessibility/compliance/testing-methodology.md)
+- [`../../accessibility/compliance/browser-at-matrix.md`](../../accessibility/compliance/browser-at-matrix.md)
+- [`../../accessibility/compliance/wcag-2.2-aa-matrix.md`](../../accessibility/compliance/wcag-2.2-aa-matrix.md)
+- [`../../accessibility/compliance/act-rule-template.md`](../../accessibility/compliance/act-rule-template.md)
 
 Test applicable interfaces for:
 
@@ -363,4 +363,4 @@ Automated checks supplement but do not replace keyboard, zoom, screen-reader, co
 
 Do not claim WCAG conformance while any applicable requirement is failed, blocked, untested, `cantTell`, or manual-pending.
 
-Do not use “partially conformant” for ordinary first-party defects. Follow the claim and partial-statement rules in [`../STANDARDS.md`](../STANDARDS.md).
+Do not use “partially conformant” for ordinary first-party defects. Follow the claim and partial-statement rules in [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md).

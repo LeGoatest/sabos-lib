@@ -15,5 +15,5 @@ Tailwind CSS is not a WDBASIC core requirement. When Tailwind is adopted, reusab
 
 ## References
 
-- [`../../TAILWIND_PATTERN.md`](../../TAILWIND_PATTERN.md)
+- [`../../../TCbasic/docs/references/tailwind-hard-pattern.md`](../../../TCbasic/docs/references/tailwind-hard-pattern.md)
 - [`../../../TCbasic/README.md`](../../../TCbasic/README.md)

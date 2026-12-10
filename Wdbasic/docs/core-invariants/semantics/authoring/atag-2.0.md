@@ -3,7 +3,7 @@
 > **Authority:** Binding when a product creates, edits, templates, imports, transforms, or publishes web content  
 > **Core entry point:** [`../README.md`](../README.md)  
 > **Output contract:** [`accessible-output.md`](accessible-output.md)  
-> **Reusable rule contract:** [`../compliance/act-rule-template.md`](../compliance/act-rule-template.md)
+> **Reusable rule contract:** [`../../accessibility/compliance/act-rule-template.md`](../../accessibility/compliance/act-rule-template.md)
 
 ATAG 2.0 has two responsibilities:
 
@@ -145,7 +145,7 @@ Prompts must not imply that an automatically generated suggestion is verified co
 
 Accessibility checking is discoverable and integrated into ordinary authoring, preview, export, and publishing workflows.
 
-A reusable automated or manual checker rule follows [`../compliance/act-rule-template.md`](../compliance/act-rule-template.md).
+A reusable automated or manual checker rule follows [`../../accessibility/compliance/act-rule-template.md`](../../accessibility/compliance/act-rule-template.md).
 
 A finding identifies:
 
@@ -234,7 +234,7 @@ The interface distinguishes generated suggestions from verified content and iden
 
 ## 12. Cognitive author support
 
-Authoring workflows follow [`../cognitive-accessibility.md`](../cognitive-accessibility.md).
+Authoring workflows follow [`../../accessibility/cognitive-accessibility.md`](../../accessibility/cognitive-accessibility.md).
 
 The tool should help authors create:
 
@@ -267,7 +267,7 @@ Help remains consistently located and keyboard accessible.
 
 Generated output follows [`accessible-output.md`](accessible-output.md).
 
-When the tool produces native application content or non-web documents, it also follows [`../non-web-accessibility.md`](../non-web-accessibility.md).
+When the tool produces native application content or non-web documents, it also follows [`../../accessibility/non-web-accessibility.md`](../../accessibility/non-web-accessibility.md).
 
 The tool records separate evidence for:
 

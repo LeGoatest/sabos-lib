@@ -2,8 +2,8 @@
 
 > **Profile type:** Expertise-led service profile  
 > **Core entry point:** [`../README.md`](../README.md)  
-> **Token contracts:** [`../tokens/`](../tokens/)  
-> **Component contract:** [`../components/component-contracts.md`](../components/component-contracts.md)
+> **Token contracts:** [`../../core-invariants/semantics/tokens/`](../../core-invariants/semantics/tokens/)  
+> **Component contract:** [`../../core-invariants/semantics/components/component-contracts.md`](../../core-invariants/semantics/components/component-contracts.md)
 
 This profile applies to consultancies, agencies, accountants, legal-service providers, engineers, architects, advisors, software service firms, and other expertise-led organizations.
 
@@ -75,7 +75,7 @@ Avoid:
 - Long all-capital labels.
 - Unexplained technical or legal jargon.
 
-Typography follows [`../tokens/typography.md`](../tokens/typography.md).
+Typography follows [`../../core-invariants/semantics/tokens/typography.md`](../../core-invariants/semantics/tokens/typography.md).
 
 ## 5. Trust architecture
 
@@ -166,7 +166,7 @@ Avoid creating thin pages that differ only by industry name or keyword.
 - Download or resource panel with accurate file information.
 - Loading, empty, validation, error, and success states.
 
-All components follow [`../components/component-contracts.md`](../components/component-contracts.md).
+All components follow [`../../core-invariants/semantics/components/component-contracts.md`](../../core-invariants/semantics/components/component-contracts.md).
 
 ## 10. Consultation and inquiry forms
 

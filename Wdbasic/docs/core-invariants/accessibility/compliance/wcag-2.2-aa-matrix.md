@@ -193,7 +193,7 @@ wcag_claim:
 
 Do not use a generic `partial` matrix or claim status.
 
-A Statement of Partial Conformance is permitted only under the narrowly defined conditions in [`../STANDARDS.md`](../STANDARDS.md):
+A Statement of Partial Conformance is permitted only under the narrowly defined conditions in [`../../measurable-evidence/standards.md`](../../measurable-evidence/standards.md):
 
 - Clearly identified uncontrolled third-party or user-contributed content.
 - Lack of accessibility support for a human language.
