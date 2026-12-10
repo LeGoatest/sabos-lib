@@ -12,6 +12,7 @@
 - [Inline documentation](profiles/inline-documentation.md)
 - [API documentation](profiles/api-documentation.md)
 - [Architecture documentation](profiles/architecture-documentation.md)
+- [Visual documentation](profiles/visual-documentation.md) — optional diagram selection, design, provenance and validation guidance.
 
 ## Standards and evidence
 

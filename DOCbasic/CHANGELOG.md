@@ -28,6 +28,8 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Added
 
+- Added an optional visual documentation profile, informed by a pinned Diagram Design source review; preserve editable sources, technical accuracy, accessibility and offline resource boundaries.
+
 - Adopted documentation integrity and technical writing contracts.
 - Added source records, profiles, controlled terminology guidance, reusable templates, examples, and adoption guidance.
 - Added machine-readable rule projection, schema, and read-only structural validation tooling.
