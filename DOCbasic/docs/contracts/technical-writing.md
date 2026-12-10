@@ -10,7 +10,7 @@ This contract applies to human and AI authoring. Subject contracts and repositor
 
 ### DOC-WRITE-001 — Explicit requirement language
 
-Authors MUST use uppercase MUST, MUST NOT, SHOULD, SHOULD NOT, or MAY for requirements expressed with BCP 14 keywords in new normative contracts and specifications. Include an interpretation statement or link to [BCP 14](../standards/rfc-2119-8174.md). Do not assign normative force to ordinary lowercase words. Preserve existing requirement strength during edits.
+Authors MUST use uppercase MUST, MUST NOT, SHOULD, SHOULD NOT, or MAY for requirements expressed with BCP 14 keywords in new normative contracts and specifications. Include an interpretation statement or link to [BCP 14](../standards/rfc-2119-8174.md). Under the BCP 14 convention, lowercase words do not acquire special BCP 14 meanings. Existing domain contracts may establish binding requirements in ordinary language or use a different declared convention. Preserve their requirement strength during edits.
 
 ### DOC-WRITE-002 — Terminology integrity
 

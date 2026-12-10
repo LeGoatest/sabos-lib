@@ -6,6 +6,8 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Fixed
 
+- Clarified BCP 14 keyword interpretation without weakening existing domain-specific or ordinary-language requirements; recorded the targeted contract and governance link review.
+
 - Audited all 79 existing AGENTS.md files for local link targets and recorded the migration findings.
 
 - Recorded the initial cross-system documentation audit and corrected stale root navigation references.

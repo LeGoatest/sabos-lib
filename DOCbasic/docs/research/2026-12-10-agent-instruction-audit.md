@@ -37,6 +37,14 @@ The routing extraction preserves its original content, requirement strength, con
 
 Local Git access is blocked by DNS resolution. Python and Vale were not run against a complete checkout. Link inspection uses the committed GitHub tree and fetched Markdown files.
 
+## Contract and governance review
+
+A second targeted structural review inspected 27 Markdown files: the contract directories, SEObasic cross-domain invariants, the WDBASIC core contract, and the named repository governance documents, including the routing document. This selection includes a template and contract indexes. All 27 files were fetched and no missing local inline link targets were found.
+
+The review also compared DOC-WRITE-001 with WDBASIC's declared requirement-language convention and BCP 14. DOCbasic now clarifies that capitalization defines BCP 14 keyword interpretation; it does not invalidate an existing ordinary-language obligation or a domain-specific convention. No existing requirement was weakened. DBbasic and SCAFbasic proposals remain non-binding.
+
+This was a focused requirement-language and routing review, not a complete semantic certification of all contracts or all 383 baseline Markdown files.
+
 ## Continuation
 
 Prioritize binding contracts and active knowledge indexes, then profiles and current guidance. Preserve research, historical references, and canonical practitioner wording. Record baseline and newly introduced findings separately.
