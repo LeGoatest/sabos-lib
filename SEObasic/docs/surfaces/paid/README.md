@@ -24,11 +24,11 @@ This domain can preserve knowledge about:
 
 ## Cross-domain relationships
 
-- Website/landing pages: [`../websites/`](../websites/README.md)
-- Organic social: [`../social-media/`](../social-media/README.md)
-- Local search/service areas: [`../local-search/`](../local-search/README.md)
-- Content philosophy/source material: [`../content/`](../content/README.md)
-- Entity and conversion relationships: [`../entities/`](../entities/README.md)
+- Website/landing pages: [`../owned-web/`](../owned-web/README.md)
+- Organic social: [`../social/`](../social/README.md)
+- Local search/service areas: [`../local-maps/`](../local-maps/README.md)
+- Content philosophy/source material: [`../../strategies/content/`](../../strategies/content/README.md)
+- Entity and conversion relationships: [`../../strategies/entity-relationships/`](../../strategies/entity-relationships/README.md)
 
 ## Principle
 

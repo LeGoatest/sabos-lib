@@ -18,7 +18,7 @@ This domain is intentionally broader than technical SEO. It can preserve knowled
 
 ## Current canonical material
 
-- [`keyword-use.md`](keyword-use.md) — current on-page keyword/topic-language guidance covering descriptive URLs, titles, headings, body copy, link text, image alt text, search intent, natural language, and keyword-stuffing boundaries.
+- [`../../strategies/on-page/keyword-use.md`](../../strategies/on-page/keyword-use.md) — current on-page keyword/topic-language guidance covering descriptive URLs, titles, headings, body copy, link text, image alt text, search intent, natural language, and keyword-stuffing boundaries.
 
 - [`service-area-page-strategy.md`](service-area-page-strategy.md) — doorway-abuse warnings, regional service-area hubs, evidence-based city-page use cases, and safe retirement of thin city URLs.
 - [`technical/google-sitelinks.md`](technical/google-sitelinks.md) — Google ordinary sitelinks, truthful link hierarchy, canonical destinations, and automated selection.
@@ -27,15 +27,15 @@ This domain is intentionally broader than technical SEO. It can preserve knowled
 
 SEObasic distinguishes **keywords used naturally in visible/descriptive website content** from the legacy `<meta name="keywords">` field.
 
-Current keyword/topic language belongs in semantically appropriate page content. Legacy metadata status belongs in [`../technical/metadata.md`](../technical/metadata.md).
+Current keyword/topic language belongs in semantically appropriate page content. Legacy metadata status belongs in [`technical/metadata.md`](technical/metadata.md).
 
 ## Boundaries
 
-Technical crawling/indexing/metadata rules belong in [`../technical/`](../technical/README.md).
+Technical crawling/indexing/metadata rules belong in [`technical/`](technical/README.md).
 
-Content philosophy belongs in [`../content/`](../content/README.md).
+Content philosophy belongs in [`../../strategies/content/`](../../strategies/content/README.md).
 
-Local-search mechanics belong in [`../local-search/`](../local-search/README.md).
+Local-search mechanics belong in [`../local-maps/`](../local-maps/README.md).
 
 WDBASIC remains authoritative for web architecture, accessibility, security, progressive enhancement, and implementation behavior.
 

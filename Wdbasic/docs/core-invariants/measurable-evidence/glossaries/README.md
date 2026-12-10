@@ -2,7 +2,7 @@
 
 > **Status:** Non-normative terminology reference  
 > **Canonical entry point:** [`../README.md`](../README.md)  
-> **Standards registry:** [`../STANDARDS.md`](../STANDARDS.md)
+> **Standards registry:** [`../standards.md`](../standards.md)
 
 The glossaries explain recurring terminology used across WDBASIC. They do not create requirements by themselves. Binding requirements remain in the architecture, accessibility, form, security, privacy, authoring, component, token, and compliance contracts.
 

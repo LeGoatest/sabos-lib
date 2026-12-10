@@ -22,12 +22,12 @@ This domain can preserve knowledge about:
 
 ## Relationship to T.E.S.T.I.N.G.
 
-The T.E.S.T.I.N.G. philosophy in [`../content/testing-philosophy.md`](../content/testing-philosophy.md) is a cross-channel content/community philosophy and has historically been applied to social campaigns.
+The T.E.S.T.I.N.G. philosophy in [`../../strategies/content/testing-philosophy.md`](../../strategies/content/testing-philosophy.md) is a cross-channel content/community philosophy and has historically been applied to social campaigns.
 
 Social-media tactics may specialize how the philosophy is expressed without redefining it.
 
 ## Boundary
 
-Paid social campaigns belong primarily in [`../paid-media/`](../paid-media/README.md). YouTube-specific channel/video behavior belongs in [`../youtube/`](../youtube/README.md).
+Paid social campaigns belong primarily in [`../paid/`](../paid/README.md). YouTube-specific channel/video behavior belongs in [`../youtube/`](../youtube/README.md).
 
 See [`AGENTS.md`](AGENTS.md) before automated changes.

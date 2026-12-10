@@ -24,17 +24,17 @@ Content knowledge in SEObasic can include:
 
 - [`testing-philosophy.md`](testing-philosophy.md) — authoritative wording of the T.E.S.T.I.N.G. philosophy.
 - [`testing-method.md`](testing-method.md) — application guidance that does not redefine the philosophy.
-- [`../references/testing-history.md`](../references/testing-history.md) — historical applications and recovered context.
+- [`../../evidence/historical-references/testing-history.md`](../../evidence/historical-references/testing-history.md) — historical applications and recovered context.
 
 ## Channel relationship
 
 This directory owns content philosophy and reusable content strategy. Channel-specific mechanics belong in their own domains:
 
-- websites → [`../websites/`](../websites/README.md)
-- organic social → [`../social-media/`](../social-media/README.md)
-- paid/PPC → [`../paid-media/`](../paid-media/README.md)
-- local/Google Business Profile/maps → [`../local-search/`](../local-search/README.md)
-- YouTube → [`../youtube/`](../youtube/README.md)
+- websites → [`../../surfaces/owned-web/`](../../surfaces/owned-web/README.md)
+- organic social → [`../../surfaces/social/`](../../surfaces/social/README.md)
+- paid/PPC → [`../../surfaces/paid/`](../../surfaces/paid/README.md)
+- local/Google Business Profile/maps → [`../../surfaces/local-maps/`](../../surfaces/local-maps/README.md)
+- YouTube → [`../../surfaces/youtube/`](../../surfaces/youtube/README.md)
 
 A content idea may travel across several channels without the channels becoming interchangeable.
 

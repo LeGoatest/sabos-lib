@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Corrected 37 stale link occurrences across eight active knowledge indexes after reviewing all 88 README.md files.
+
 - Clarified BCP 14 keyword interpretation without weakening existing domain-specific or ordinary-language requirements; recorded the targeted contract and governance link review.
 
 - Reduced persistent root agent context by extracting scoped subsystem routing; corrected 15 stale nested agent instruction link occurrences and recorded the audit.

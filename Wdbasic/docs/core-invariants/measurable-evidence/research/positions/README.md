@@ -1,7 +1,7 @@
 # WDBASIC Practitioner Positions
 
 > **Status:** Evolving position and research-history domain  
-> **Parent authority:** [`../core-invariants.md`](../core-invariants.md)
+> **Parent authority:** [`../../../README.md`](../../../README.md)
 
 This directory records deliberate WDBASIC preferences, historical heuristics, research findings, adversarial audits, tradeoffs, and acknowledged practitioner bias separately from formal standards and binding contracts.
 
@@ -18,9 +18,9 @@ A position does not silently override core invariants, binding contracts, or ext
 
 ## Current authoritative successors
 
-- [`../core-invariants.md`](../core-invariants.md)
-- [`../experience-evaluation.md`](../experience-evaluation.md)
-- [`../content-strategies/README.md`](../content-strategies/README.md)
-- [`../technology-profiles/README.md`](../technology-profiles/README.md)
+- [`../../../README.md`](../../../README.md)
+- [`../../../../experience-evaluation/README.md`](../../../../experience-evaluation/README.md)
+- [`../../../../content-strategies/README.md`](../../../../content-strategies/README.md)
+- [`../../../../technology-profiles/README.md`](../../../../technology-profiles/README.md)
 
 Use [`AGENTS.md`](AGENTS.md) for automated maintenance.

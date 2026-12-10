@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Corrected six stale references in the glossary and practitioner-position indexes to the current authoritative successors.
+
 - Repaired stale core-invariant, standards, changelog and local scope references in eight nested agent instruction files. Existing obligations are unchanged.
 
 ### Added

@@ -23,11 +23,11 @@ This domain can preserve knowledge about:
 
 ## Cross-domain relationships
 
-- Websites: [`../websites/`](../websites/README.md)
-- Entities/internal links: [`../entities/`](../entities/README.md)
-- Content: [`../content/`](../content/README.md)
-- Organic social: [`../social-media/`](../social-media/README.md)
-- Paid media: [`../paid-media/`](../paid-media/README.md)
+- Websites: [`../owned-web/`](../owned-web/README.md)
+- Entities/internal links: [`../../strategies/entity-relationships/`](../../strategies/entity-relationships/README.md)
+- Content: [`../../strategies/content/`](../../strategies/content/README.md)
+- Organic social: [`../social/`](../social/README.md)
+- Paid media: [`../paid/`](../paid/README.md)
 
 For decisions about whether serviced cities need distinct indexable website pages, follow the [owned-web regional-hub and city-page strategy](../owned-web/service-area-page-strategy.md). Local map coverage, a listed city, or Google Business Profile service-area selection do not automatically justify an independent landing page.
 
