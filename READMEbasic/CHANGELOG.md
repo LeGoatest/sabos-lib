@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Corrected the README integrity contract's obsolete template link.
+
 ### Added
 
 - `docs/` as the canonical home for READMEbasic contracts, positions, profiles, research, standards/platform guidance, references, glossaries, best-practice synthesis, and resources.

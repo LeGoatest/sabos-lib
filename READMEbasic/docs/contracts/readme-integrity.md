@@ -45,4 +45,4 @@ Where practical:
 
 ## Exceptions
 
-Clearly labeled examples/placeholders may exist in [`../TEMPLATE.md`](../TEMPLATE.md), but template placeholders MUST be removed or replaced with verified project facts before publication.
+Clearly labeled examples/placeholders may exist in [`../../templates/README-template.md`](../../templates/README-template.md), but template placeholders MUST be removed or replaced with verified project facts before publication.

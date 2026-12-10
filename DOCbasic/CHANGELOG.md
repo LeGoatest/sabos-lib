@@ -4,6 +4,10 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ## [Unreleased]
 
+### Fixed
+
+- Recorded the initial cross-system documentation audit and corrected stale root navigation references.
+
 ### Added
 
 - Adopted documentation integrity and technical writing contracts.

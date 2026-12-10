@@ -155,7 +155,7 @@ Read:
 4. nearest domain `AGENTS.md` / README and applicable contracts
 5. positions, research, standards, references, glossaries, measurement definitions, or examples only as relevant
 
-Canonical T.E.S.T.I.N.G. location: [`SEObasic/docs/content/testing-philosophy.md`](SEObasic/docs/content/testing-philosophy.md). Do not redefine its letters or normalize its canonical wording.
+Canonical T.E.S.T.I.N.G. location: [`SEObasic/docs/strategies/content/testing-philosophy.md`](SEObasic/docs/strategies/content/testing-philosophy.md). Do not redefine its letters or normalize its canonical wording.
 
 Measurement work follows [`SEObasic/docs/measurement/contracts/metric-semantics.md`](SEObasic/docs/measurement/contracts/metric-semantics.md).
 

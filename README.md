@@ -173,10 +173,10 @@ Important distinctions are intentional:
 | TCBasic architecture rules | [`TCbasic/docs/architecture/rules.md`](TCbasic/docs/architecture/rules.md) |
 | TCBasic reference CSS | [`TCbasic/src/`](TCbasic/src/) |
 | SEObasic knowledge index | [`SEObasic/docs/README.md`](SEObasic/docs/README.md) |
-| T.E.S.T.I.N.G. philosophy | [`SEObasic/docs/content/testing-philosophy.md`](SEObasic/docs/content/testing-philosophy.md) |
-| SEObasic contracts | [`SEObasic/docs/contracts/README.md`](SEObasic/docs/contracts/README.md) |
+| T.E.S.T.I.N.G. philosophy | [`SEObasic/docs/strategies/content/testing-philosophy.md`](SEObasic/docs/strategies/content/testing-philosophy.md) |
+| SEObasic invariants and contracts | [`SEObasic/docs/invariants/README.md`](SEObasic/docs/invariants/README.md) |
 | Metric semantics contract | [`SEObasic/docs/measurement/contracts/metric-semantics.md`](SEObasic/docs/measurement/contracts/metric-semantics.md) |
-| Measurement glossary | [`SEObasic/docs/glossaries/measurement-and-analytics.md`](SEObasic/docs/glossaries/measurement-and-analytics.md) |
+| Measurement glossary | [`SEObasic/docs/terminology/measurement-and-analytics.md`](SEObasic/docs/terminology/measurement-and-analytics.md) |
 | READMEbasic knowledge index | [`READMEbasic/docs/README.md`](READMEbasic/docs/README.md) |
 | README Integrity Contract | [`READMEbasic/docs/contracts/readme-integrity.md`](READMEbasic/docs/contracts/readme-integrity.md) |
 | README template artifact | [`READMEbasic/templates/README-template.md`](READMEbasic/templates/README-template.md) |

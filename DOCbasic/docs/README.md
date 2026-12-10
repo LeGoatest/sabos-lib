@@ -29,6 +29,7 @@
 
 - [Terminology](glossaries/technical-writing.md)
 - [Adoption guide](adoption.md)
+- [Initial entrypoint audit](research/2026-12-10-entrypoint-audit.md)
 - [Validation](../validation/README.md)
 - [Templates](../templates/README.md)
 - [Examples](../examples/README.md)
