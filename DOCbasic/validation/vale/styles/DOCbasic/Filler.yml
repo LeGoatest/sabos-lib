@@ -1,0 +1,9 @@
+extends: existence
+message: "Review '%s' for unnecessary prose; retain it if technically meaningful."
+level: suggestion
+ignorecase: true
+tokens:
+  - very
+  - basically
+  - obviously
+  - simply

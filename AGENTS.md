@@ -112,6 +112,10 @@ inspect
 
 Do not repeatedly re-inspect unchanged material without a concrete reason. Do not restart a completed task phase or discard approved scope merely because work moves into a later phase.
 
+## Documentation routing
+
+For new or materially revised technical documentation, read [`DOCbasic/README.md`](DOCbasic/README.md) and its applicable writing and integrity contracts. Preserve local subject authority and READMEbasic requirements. Retrieve profiles and evidence only when relevant.
+
 ## Subsystem routing
 
 ### WDBASIC
@@ -209,6 +213,10 @@ For site or application architecture selection, MVC/HMVC/DDD, module and package
 6. Applicable user-established/project architecture and governing neighboring subsystem contracts
 
 Model definitions and examples are guidance, not automatic authorization to restructure existing projects. SCAFbasic's structure-review contract is **proposed**, not binding.
+
+### DOCbasic
+
+For documentation standards, agent instructions, technical prose, terminology, inline/API/architecture documentation or validation, read [`DOCbasic/README.md`](DOCbasic/README.md), [`DOCbasic/AGENTS.md`](DOCbasic/AGENTS.md) and the applicable profile and contracts. DOCbasic does not authorize implementation changes or override subject-specific requirements.
 
 ## Commands and evidence
 

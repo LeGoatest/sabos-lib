@@ -29,3 +29,7 @@ Do not add a fifth peer knowledge domain without deliberate WDBASIC governance c
 ## Migration rule
 
 When relocating material, substantive requirements do not weaken merely because paths change. Repair parent authority and cross-links in the same change set. Do not keep duplicate authoritative copies solely to preserve an old path.
+
+## Technical writing
+
+Apply [DOCbasic](../../DOCbasic/README.md) to new or materially revised technical documentation. Preserve local subject authority, terminology, historical evidence and requirement strength.

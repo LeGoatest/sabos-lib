@@ -8,6 +8,8 @@ READMEbasic is SABOS Lib's evidence-based knowledge framework for creating READM
 
 A README is the project's **front door**, not a copy of the entire documentation set.
 
+[DOCbasic](../DOCbasic/README.md) governs general technical writing and documentation integrity; READMEbasic retains ownership of README-specific requirements.
+
 ## Reader questions
 
 A strong README should help its intended reader answer, in roughly this order:

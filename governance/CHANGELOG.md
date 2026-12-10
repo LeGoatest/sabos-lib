@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Added
 
+- Adopted DOCbasic as the eighth knowledge system for technical writing and documentation integrity; added scoped governance routing, profile and evidence records, rule projection and validation guidance without changing existing subject contracts or deployment workflows.
+
 - Renamed the structural architecture subsystem from SETUPbasic to SCAFbasic without changing its authority boundary.
 
 - Recognized SCAFbasic as a separate site/application structural-architecture knowledge domain, with explicit boundaries against WDBASIC, DBbasic, DevOpsbasic and the other governed systems; updated governance routing without weakening existing invariants.

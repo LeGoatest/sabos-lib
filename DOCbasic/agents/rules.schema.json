@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DOCbasic rule projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "spec_version",
+    "kind",
+    "id",
+    "authority_class",
+    "canonical_sources",
+    "rules"
+  ],
+  "properties": {
+    "spec_version": {
+      "const": "0.1.0"
+    },
+    "kind": {
+      "const": "standard_projection"
+    },
+    "id": {
+      "const": "docbasic"
+    },
+    "authority_class": {
+      "const": "canonical_projection"
+    },
+    "canonical_sources": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^docs/contracts/[a-z-]+\\.md$"
+      }
+    },
+    "rules": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "effect",
+          "strength",
+          "validation",
+          "source",
+          "scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^DOC-(WRITE|INT)-[0-9]{3}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "effect": {
+            "enum": [
+              "require",
+              "forbid",
+              "allow",
+              "inform"
+            ]
+          },
+          "strength": {
+            "enum": [
+              "must",
+              "should",
+              "may"
+            ]
+          },
+          "validation": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "mode"
+            ],
+            "properties": {
+              "mode": {
+                "enum": [
+                  "structural",
+                  "deterministic",
+                  "semantic",
+                  "external",
+                  "mixed"
+                ]
+              }
+            }
+          },
+          "source": {
+            "type": "string",
+            "pattern": "^docs/contracts/[a-z-]+\\.md$"
+          },
+          "scope": {
+            "const": "new_or_materially_revised_technical_documentation"
+          }
+        }
+      }
+    }
+  }
+}

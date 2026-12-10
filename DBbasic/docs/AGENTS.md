@@ -12,3 +12,7 @@ Inherit [DBbasic/AGENTS.md](../AGENTS.md) and [repository governance](../../gove
 5. Preserve the dated full research record; corrections belong in an annotated revision or evidence update, not a silent rewrite of historical findings.
 6. Keep in-repo relative links accurate; update both knowledge routing and changelogs when authority paths change.
 7. For technical claims, separate constraints that the database actually enforces from behavior delegated to app, identity provider, deployment, or operator.
+
+## Technical writing
+
+Apply [DOCbasic](../../DOCbasic/README.md) to new or materially revised technical documentation. Preserve local subject authority, terminology, historical evidence and requirement strength.

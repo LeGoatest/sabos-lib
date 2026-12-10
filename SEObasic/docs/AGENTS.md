@@ -124,3 +124,7 @@ When correcting an error:
 Taxonomy describes responsibility, not prestige. Moving a file between roles does not automatically strengthen or weaken its authority.
 
 Do not create directories merely for visual symmetry. Create a role/subdomain only when actual knowledge justifies it.
+
+## Technical writing
+
+Apply [DOCbasic](../../DOCbasic/README.md) to new or materially revised technical documentation. Preserve local subject authority, terminology, historical evidence and requirement strength.

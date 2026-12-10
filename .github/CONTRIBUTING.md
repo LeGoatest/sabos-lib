@@ -18,7 +18,7 @@ Before changing DevOpsbasic, read [`../DevOpsbasic/README.md`](../DevOpsbasic/RE
 
 ## Other systems
 
-For WDBASIC, SEObasic, READMEbasic, or governance changes:
+For WDBASIC, SEObasic, READMEbasic, DOCbasic, or governance changes:
 
 1. Read the subsystem `README.md`.
 2. Read the subsystem `AGENTS.md`.
@@ -28,3 +28,5 @@ For WDBASIC, SEObasic, READMEbasic, or governance changes:
 6. Follow [`../governance/change-control.md`](../governance/change-control.md) when intentionally mutating an established contract or architecture.
 
 Repository-wide changes also update [`../CHANGELOG.md`](../CHANGELOG.md) when notable.
+
+For new or materially revised technical documentation, follow [DOCbasic](../DOCbasic/README.md) and the applicable subject contract. Do not change implementation merely to satisfy an editorial preference.

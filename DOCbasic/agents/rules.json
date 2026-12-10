@@ -1,0 +1,122 @@
+{
+  "spec_version": "0.1.0",
+  "kind": "standard_projection",
+  "id": "docbasic",
+  "authority_class": "canonical_projection",
+  "canonical_sources": [
+    "docs/contracts/technical-writing.md",
+    "docs/contracts/documentation-integrity.md"
+  ],
+  "rules": [
+    {
+      "id": "DOC-WRITE-001",
+      "title": "Explicit requirement language",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "mixed"
+      },
+      "source": "docs/contracts/technical-writing.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-WRITE-002",
+      "title": "Terminology integrity",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/technical-writing.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-WRITE-003",
+      "title": "Procedural clarity",
+      "effect": "require",
+      "strength": "should",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/technical-writing.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-WRITE-004",
+      "title": "Scope and purpose",
+      "effect": "require",
+      "strength": "should",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/technical-writing.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-WRITE-005",
+      "title": "Exceptions",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/technical-writing.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-INT-001",
+      "title": "Evidence and state",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "mixed"
+      },
+      "source": "docs/contracts/documentation-integrity.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-INT-002",
+      "title": "Knowledge authority",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "mixed"
+      },
+      "source": "docs/contracts/documentation-integrity.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-INT-003",
+      "title": "Canonical references",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "mixed"
+      },
+      "source": "docs/contracts/documentation-integrity.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-INT-004",
+      "title": "Validation honesty",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/documentation-integrity.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    },
+    {
+      "id": "DOC-INT-005",
+      "title": "Preserve semantics",
+      "effect": "require",
+      "strength": "must",
+      "validation": {
+        "mode": "semantic"
+      },
+      "source": "docs/contracts/documentation-integrity.md",
+      "scope": "new_or_materially_revised_technical_documentation"
+    }
+  ]
+}

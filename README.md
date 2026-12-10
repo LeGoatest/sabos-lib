@@ -1,12 +1,12 @@
 # SABOS Lib
 
-A governed library of reusable knowledge systems, implementation contracts, practitioner positions, standards, research, references, glossaries, examples, and subject artifacts for site/application setup and architecture, web architecture, relational database engineering, semantic Tailwind CSS, search/digital marketing, README quality, DevOps/CI/CD operations, and regression-resistant agent-assisted work.
+A governed library of reusable knowledge systems, implementation contracts, practitioner positions, standards, research, references, glossaries, examples, and subject artifacts for site/application setup and architecture, web architecture, relational database engineering, semantic Tailwind CSS, search/digital marketing, README quality, technical documentation, DevOps/CI/CD operations, and regression-resistant agent-assisted work.
 
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 
 `sabos-lib` is the umbrella repository. It is **not** a Tailwind package, application, or build repository.
 
-The repository currently contains seven complementary `*basic` systems plus repository-wide governance. Each system owns a distinct professional subject area while sharing one structural model for preserving knowledge without flattening its authority.
+The repository currently contains eight complementary `*basic` systems plus repository-wide governance. Each system owns a distinct professional subject area while sharing one structural model for preserving knowledge without flattening its authority.
 
 ## What lives here
 
@@ -19,6 +19,7 @@ The repository currently contains seven complementary `*basic` systems plus repo
 | **DevOpsbasic** | Branch semantics, GitHub Actions, CI/CD, environment separation, production promotion, cPanel API deployment adapters, Laravel CI guidance, and reusable workflow templates. | Evolving knowledge framework | [`DevOpsbasic/README.md`](DevOpsbasic/README.md) |
 | **DBbasic** | Relational data modeling, cross tables, SQL constraints, multiuser/tenant integrity, transactions, indexing, SQLite/MySQL/PostgreSQL profiles, migrations, recovery, and validation examples. | Research-backed knowledge framework; proposed schema contract | [`DBbasic/README.md`](DBbasic/README.md) |
 | **SCAFbasic** | Site and application setup: architecture models, directory organization, capability boundaries, code/asset naming, deployment topology distinctions, selection guides and reference trees. | Evolving knowledge framework; proposed review contract | [`SCAFbasic/README.md`](SCAFbasic/README.md) |
+| **DOCbasic** | Technical writing, documentation integrity, terminology, document profiles and validation. | Adopted contracts; evolving framework | [`DOCbasic/README.md`](DOCbasic/README.md) |
 | **Governance** | Repository-wide authority, invariants, knowledge-system structure, change control, agent operations, validation, and anti-regression rules. | Binding | [`governance/README.md`](governance/README.md) |
 
 ## Shared system shape
@@ -88,7 +89,8 @@ SABOS Lib
 │   ├── docs/    → relational design, data integrity, research, engine profiles
 │   └── examples/sqlite/ → validated illustrative relational schema
 │
-└── SCAFbasic
+├── SCAFbasic
+└── DOCbasic
     ├── docs/    → architecture model catalog, selection and structure guidance
     └── examples/ → illustrative site/application trees
 ```
@@ -100,6 +102,7 @@ The systems are complementary rather than interchangeable.
 - **TCBasic** specializes semantic Tailwind CSS architecture and provides reference CSS without making SABOS Lib a package/build repository.
 - **SEObasic** governs discovery, content, local search, channels, and measurement semantics.
 - **READMEbasic** governs evidence-backed project entrypoint documentation.
+- **DOCbasic** governs technical writing and documentation integrity without redefining subject contracts.
 - **DBbasic** governs relational modeling, integrity, multiuser data boundaries, indexing, transactions, migrations and engine-qualified database guidance without changing adopted application schemas.
 - **DevOpsbasic** governs reusable branch, CI/CD, environment, promotion, and deployment semantics for adopting projects without making SABOS Lib itself a deployment target.
 - **Governance** defines how these bodies of knowledge evolve without silent contract drift and how agents recover context, preserve task state, execute within scope, and validate work.
@@ -145,6 +148,7 @@ Important distinctions are intentional:
 | Work with semantic Tailwind architecture | [`TCbasic/README.md`](TCbasic/README.md) |
 | Work on SEO, local search, content, PPC, social, YouTube, or measurement | [`SEObasic/README.md`](SEObasic/README.md) |
 | Create or improve README documentation | [`READMEbasic/README.md`](READMEbasic/README.md) |
+| Write or review technical documentation | [`DOCbasic/README.md`](DOCbasic/README.md) |
 | Design SQL schemas, cross tables, tenant relationships, indexes, migrations or backup/restore strategies | [`DBbasic/README.md`](DBbasic/README.md) |
 | Define branch roles, CI/CD, production promotion, or cPanel deployment behavior | [`DevOpsbasic/README.md`](DevOpsbasic/README.md) |
 | Understand repository agent/change-control rules | [`AGENTS.md`](AGENTS.md), [`governance/README.md`](governance/README.md) |

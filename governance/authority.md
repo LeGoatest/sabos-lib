@@ -112,6 +112,10 @@ Its research and practitioner positions are informative; proposed contracts are 
 
 Cross-subsystem changes must respect the controlling contract of each affected subsystem. One subsystem must not redefine another subsystem's authority by implication.
 
+### DOCbasic
+
+[`../DOCbasic/`](../DOCbasic/README.md) owns cross-system technical writing, documentation integrity, terminology coordination, profiles, and documentation validation. Its adopted contracts apply to new and materially revised SABOS technical documentation, including agent instructions. Repository governance and subject-specific contracts retain precedence; READMEbasic retains README-specific authority. DOCbasic MUST NOT change technical decisions, implementation behavior, canonical domain definitions, or external-standard compliance claims through editorial rules. Historical evidence and quotations retain provenance. Adopting projects explicitly select applicability.
+
 ## 6. Evidence has interpretive weight, not legislative authority
 
 Existing code/reference source, tests where present, rendered output, routes, data shapes, artifacts, practitioner records, research, platform guidance, measurements, and examples may all provide evidence within their scope.

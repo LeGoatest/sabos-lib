@@ -55,3 +55,7 @@ When moving or renaming documentation:
 ## Governing maxim
 
 > **Preserve the knowledge. Clarify its authority. Do not recreate package machinery around it.**
+
+## Technical writing
+
+Apply [DOCbasic](../../DOCbasic/README.md) to new or materially revised technical documentation. Preserve local subject authority, terminology, historical evidence and requirement strength.

@@ -29,3 +29,7 @@ Templates under [`../templates/`](../templates/) and examples under [`../example
 ## Structural changes
 
 Moving long-form knowledge under `docs/` is structural. Preserve substantive wording, update canonical paths/authority links, and record notable moves in the subsystem changelog.
+
+## Technical writing
+
+Apply [DOCbasic](../../DOCbasic/README.md) to new or materially revised technical documentation. Preserve local subject authority, terminology, historical evidence and requirement strength.
