@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Repaired five silently truncated SEObasic YAML scalar values and completed a controlled editorial pass across seven agent-operation contracts.
+
 - Corrected four component catalog links and recorded the remaining active documentation link audit.
 
 - Corrected 53 stale local link occurrences in 15 WDBASIC guidance and contract documents; repaired the repository Tailwind compatibility pointer.

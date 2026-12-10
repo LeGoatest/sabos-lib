@@ -6,19 +6,19 @@
 
 ## Purpose
 
-Allow concise user approvals to advance an already-defined task without forcing redundant restatement, while preventing shorthand approval from silently broadening scope.
+Allow concise approvals to advance an established task. Prevent shorthand approval from silently broadening its scope.
 
 ## Requirements
 
 ### AS-01 — Approval inherits a concrete actionable proposal
 
-A short approval applies to the immediately preceding actionable proposal, recommendation, mutation request, or implementation scope when that scope is sufficiently clear from the active task context.
+A short approval applies to the immediately preceding actionable proposal, recommendation, mutation request, or implementation scope. Apply it only when the active task context makes that scope sufficiently clear.
 
 The user does not need to restate the full proposal merely to authorize it.
 
 ### AS-02 — `proceed`
 
-When the user says `proceed` after actionable findings, recommendations, conclusions, or a concrete plan, interpret it as authorization to execute that established actionable scope.
+Interpret `proceed` as authorization to execute the established actionable scope when it follows actionable findings, recommendations, conclusions, or a concrete plan.
 
 The agent MUST NOT:
 
@@ -67,7 +67,7 @@ If the necessary adjustment crosses a new mutation boundary not covered by the a
 
 ### AS-07 — Ambiguous shorthand does not create authority
 
-When there is no identifiable immediately preceding actionable scope, shorthand approval MUST NOT be used to invent one.
+Agents MUST NOT invent an actionable scope from shorthand approval when no immediately preceding actionable scope is identifiable.
 
 Use existing repository/task context to resolve the ambiguity when possible. Ask for clarification only when the unresolved ambiguity materially changes the action and cannot be recovered safely.
 

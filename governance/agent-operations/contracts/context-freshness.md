@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Prevent repository-grounded context from becoming a false source of confidence when documentation, plans, instructions, indexes, or generated knowledge no longer match the current project state.
+Prevent false confidence in repository context when documentation, plans, instructions, indexes, or generated knowledge no longer match the project state.
 
 Repository-local context is useful only when agents can distinguish current guidance from stale, historical, superseded, or unverified material.
 
@@ -20,7 +20,7 @@ When a task materially depends on information that can change over time, the age
 
 ### CF-02 — Verify volatile facts against current evidence
 
-Volatile facts SHOULD be checked against the source that currently owns them when practical.
+Agents SHOULD check volatile facts against the source that currently owns them when practical.
 
 Examples include:
 
@@ -35,7 +35,7 @@ A historical changelog entry may explain an earlier state but MUST NOT be treate
 
 ### CF-03 — Make supersession visible
 
-When a durable decision, plan, contract, or instruction is replaced, the old record SHOULD remain historically truthful while making its superseded/deprecated status discoverable.
+When a durable decision, plan, contract, or instruction is replaced, the old record SHOULD remain historically truthful and make its superseded or deprecated status discoverable.
 
 Where practical, records SHOULD link to the source that supersedes them rather than being silently rewritten as if the earlier state never existed.
 
@@ -83,7 +83,7 @@ They MUST remain distinguishable from current controlling guidance when that dis
 
 ### CF-09 — Mechanical freshness checks are preferred when practical
 
-Stable freshness properties SHOULD be checked mechanically in the adopting repository when practical, including:
+Adopting repositories SHOULD check stable freshness properties mechanically when practical, including:
 
 - broken internal links;
 - missing referenced files;

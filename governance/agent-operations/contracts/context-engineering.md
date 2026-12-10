@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Ensure agents receive enough relevant, current project context to act correctly without treating context volume as a proxy for correctness.
+Give agents enough relevant, current project context to act correctly. Context volume does not establish correctness.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ Always-loaded repository instructions MUST prioritize:
 - essential workflow boundaries;
 - discovery pointers to deeper sources.
 
-Detailed procedures, references, examples, research, and subsystem-specific knowledge SHOULD be retrieved only when relevant.
+Agents SHOULD retrieve detailed procedures, references, examples, research, and subsystem-specific knowledge only when relevant.
 
 ### CE-02 — Retrieve selectively
 
@@ -39,7 +39,7 @@ Relevant context MAY include:
 
 Agents MUST NOT treat more retrieved text as inherently safer or more accurate.
 
-When retrieved material is irrelevant, stale, redundant, contradictory, or outside the affected scope, it SHOULD be excluded from the active working set unless needed to resolve a conflict.
+Agents SHOULD exclude irrelevant, stale, redundant, contradictory, or out-of-scope material from the active working set. Retain it when needed to resolve a conflict.
 
 ### CE-04 — Preserve provenance and source type
 
@@ -77,7 +77,7 @@ Governance MUST NOT depend on such a vendor-specific feature being available.
 
 ### CE-07 — Durable project state belongs in versioned sources
 
-Project facts that materially affect future implementation SHOULD be recorded in an appropriate repository source of truth when they are stable enough to outlive the current conversation.
+Agents SHOULD record project facts that materially affect future implementation in an appropriate repository source of truth. Record facts when they are stable enough to outlive the current conversation.
 
 Conversational memory alone SHOULD NOT be the sole durable record of architecture, contracts, approved project decisions, build/deployment procedures, or persistent implementation state.
 

@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Prevent agents from discarding established findings, constraints, approved scope, or implementation state when work moves from analysis into execution, validation, documentation, interruption, or resumption.
+Preserve established findings, constraints, approved scope, and implementation state across analysis, execution, validation, documentation, interruption, and resumption.
 
 ## Required task state
 
@@ -45,9 +45,9 @@ The agent MUST NOT silently broaden or replace the approved plan.
 
 ### TC-03 — Do not restart completed phases without cause
 
-After analysis has produced actionable findings and approval has been granted, the agent SHOULD execute rather than repeat the same analysis or ask for equivalent approval again.
+When analysis produces actionable findings and the user grants approval, the agent SHOULD execute rather than repeat the analysis or ask for equivalent approval again.
 
-Re-inspection is allowed when needed for safe execution. Re-inspection MUST NOT be used as a reason to erase already-approved intent.
+Re-inspection is allowed when needed for safe execution. Agents MUST NOT use re-inspection as a reason to erase already-approved intent.
 
 ### TC-04 — New evidence narrows revision
 
@@ -79,7 +79,7 @@ A tool failure, context switch, user interruption, context compaction, partial i
 
 On resumption, recover the latest valid task state from available repository and interaction evidence before continuing.
 
-If a durable checkpoint exists, reconcile it against the current repository state rather than executing it blindly.
+If a durable checkpoint exists, reconcile it with the current repository state before executing its steps.
 
 ### TC-07 — Completion requires state reconciliation
 

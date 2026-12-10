@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Prevent agents from relying on incomplete conversational recollection when durable repository evidence can recover the relevant state more accurately.
+Use durable repository evidence when it can recover the relevant state more accurately than incomplete conversational recollection.
 
 ## Requirements
 
@@ -38,7 +38,7 @@ When current implementation conflicts with binding authority, the agent MUST ide
 
 Changelogs, audits, handovers, and prior decisions MAY explain why the repository reached its present state.
 
-Historical records MUST NOT override a later explicit user instruction or current binding contract merely because they are detailed.
+Historical records MUST NOT override a later explicit user instruction or current binding contract on the basis of detail alone.
 
 ### RR-05 — Recover before reinventing
 
@@ -48,7 +48,7 @@ Search first when repository evidence is reasonably discoverable.
 
 ### RR-06 — Report unresolved conflicts
 
-When two apparently authoritative repository records materially conflict and the conflict cannot be resolved by date, scope, supersession, or authority, the agent MUST identify the conflict instead of choosing whichever interpretation makes implementation easier.
+If two apparently authoritative repository records materially conflict, attempt to resolve the conflict by date, scope, supersession, or authority. If these do not resolve it, the agent MUST identify the conflict instead of choosing the interpretation that makes implementation easier.
 
 ### RR-07 — Do not over-search without purpose
 

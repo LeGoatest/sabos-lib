@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Quoted five comma-containing YAML values to preserve four complete glossary definitions and the sitelinks validation assertion after parsing.
+
 - Corrected 44 stale local link occurrences across eleven SEObasic technical guidance files; preserved canonical content and requirements.
 
 - Corrected 31 stale cross-domain navigation references in six active knowledge indexes after the previous domain reorganization.

@@ -4,6 +4,10 @@ All notable changes to the agent-operations governance domain will be documented
 
 ## [Unreleased]
 
+### Fixed
+
+- Applied DOCbasic editorial guidance to seven agent-operation contracts; preserved requirement IDs, modal keywords, scope and exceptions.
+
 ### Added
 
 - Agent-operations governance domain for context engineering, repository recovery, task continuity, and approval semantics.

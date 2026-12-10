@@ -6,11 +6,11 @@
 
 ## Purpose
 
-Preserve enough task state to resume material work accurately after interruption, context compaction, agent handoff, or a later session without turning every small task into project-management bureaucracy.
+Preserve enough task state to resume material work accurately after interruption, context compaction, agent handoff, or a later session. Avoid unnecessary process for small tasks.
 
 ## Trigger
 
-A durable checkpoint SHOULD be created or updated when losing the current interaction state would likely cause substantial rediscovery, repeated approval, or unsafe ambiguity.
+Agents SHOULD create or update a durable checkpoint when loss of the current interaction state would likely cause substantial rediscovery, repeated approval, or unsafe ambiguity.
 
 Typical triggers include:
 
@@ -88,7 +88,7 @@ When a checkpoint references a durable architectural, workflow, tooling, or prod
 
 ### CP-07 — Do not store secrets or unnecessary sensitive data
 
-Checkpoints MUST NOT become a dumping ground for credentials, tokens, private customer data, or other material that should not be committed to the repository.
+Checkpoints MUST NOT contain credentials, tokens, private customer data, or other material that should not be committed to the repository.
 
 ### CP-08 — Tool/session state is not sufficient by itself
 

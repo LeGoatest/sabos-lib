@@ -6,7 +6,7 @@
 
 ## Purpose
 
-Translate high-salience agent guidance into an execution discipline that is specific enough to validate. Agents must not treat a plausible edit, a passing prose review, or an assumed command as evidence that work is complete.
+Define an execution process that agents can validate. Agents must not treat a plausible edit, a passing prose review, or an assumed command as evidence of completion.
 
 ## Requirements
 
@@ -39,7 +39,7 @@ This requirement does not justify indiscriminate repository exploration.
 
 ### EV-03 — Commands are authoritative data, not guesses
 
-Build, test, lint, generation, migration, deployment, and validation commands MUST be discovered from the owning repository/package/workflow documentation or implementation.
+Agents MUST obtain build, test, lint, generation, migration, deployment, and validation commands from the owning repository, package, or workflow documentation or implementation.
 
 Agents MUST NOT:
 
@@ -67,7 +67,7 @@ Independent checks that do not depend on the failed prerequisite MAY still run w
 
 ### EV-05 — Hard constraints should become mechanical where practical
 
-Stable, mechanically testable constraints SHOULD be enforced in the adopting implementation through tests, CI, schema validation, static checks, hooks, linters, dependency rules, or equivalent executable controls.
+Adopting implementations SHOULD enforce stable, mechanically testable constraints through tests, CI, schema validation, static checks, hooks, linters, dependency rules, or equivalent executable controls.
 
 Natural-language instructions remain the authority/rationale layer. They MUST NOT be misrepresented as deterministic enforcement.
 

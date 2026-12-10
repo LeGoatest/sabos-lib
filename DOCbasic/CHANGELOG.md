@@ -6,6 +6,8 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Fixed
 
+- Recorded machine-record reference and YAML serialization audits, and a controlled editorial review of agent-operation contracts.
+
 - Corrected four component catalog links and recorded the remaining active documentation link audit.
 
 - Corrected 53 stale local link occurrences in 15 WDBASIC guidance and contract documents; repaired the repository Tailwind compatibility pointer.
