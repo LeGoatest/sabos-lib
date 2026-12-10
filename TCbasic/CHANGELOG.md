@@ -39,6 +39,8 @@ The historical entries below preserve the framework's earlier package-oriented d
 
 ### Changed
 
+- Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.
+
 - Reframed TCBasic from a self-contained npm package into a Tailwind CSS semantic-architecture knowledge framework within SABOS Lib.
 - Kept `src/` as the canonical reference CSS implementation while removing the implication that SABOS Lib compiles it into a product.
 - Moved architecture, component, token, integration, compliance, profile, position, glossary, customization, migration, and standards knowledge under `docs/`.

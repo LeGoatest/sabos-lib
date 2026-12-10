@@ -32,6 +32,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Changed
 
+- Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.
+
 - Moved long-form READMEbasic knowledge under `docs/` while preserving `examples/` as a root illustrative artifact.
 - Moved the former root `TEMPLATE.md` to `templates/README-template.md` so reusable starting material is clearly separated from explanatory knowledge.
 - Reworked root `README.md` and `AGENTS.md` into concise entrypoint/authority routers for the `docs/`, `templates/`, and `examples/` responsibilities.

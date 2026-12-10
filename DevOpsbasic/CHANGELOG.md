@@ -17,6 +17,8 @@ All notable changes to DevOpsbasic are documented here.
 
 ### Changed
 
+- Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.
+
 - Reframed the baseline cPanel deployment pattern around the proven manually dispatched cPanel Git flow: verify `CPANEL_API_TOKEN`, call `VersionControl/retrieve`, confirm the managed repository root, then call `VersionControl/update` for an explicit `DEPLOY_BRANCH`.
 - Removed the generic project-owned shell adapter requirement from the baseline cPanel Git template; project adapters are now reserved for artifact/release strategies or server-side operations that genuinely require them.
 - Clarified that a deployment workflow may live on `main` while `dev` or `prod` remains the explicit runtime deployment source.

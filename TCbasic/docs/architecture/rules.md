@@ -43,7 +43,7 @@ The reference import graph follows this order:
 7. States.
 8. Limited utilities.
 
-A lower layer must not depend on a higher layer. Components may consume foundation and layout concepts; foundation must not depend on components.
+A lower layer must not depend on a higher layer. Components may consume foundation and layout concepts. Foundation must not depend on components.
 
 ## 4. Token flow
 
@@ -109,7 +109,7 @@ Tailwind scans source files as plain text. Therefore:
 
 - Class candidates must appear as complete static strings.
 - Dynamic class fragments are prohibited in governed examples/reference patterns.
-- Server templates, fragments, and scripts containing Tailwind candidates must be discoverable by the adopter's Tailwind configuration.
+- The adopter's Tailwind configuration must be able to discover server templates, fragments, and scripts containing Tailwind candidates.
 - Generated output should not become a source-of-truth input.
 - Safelisting should be narrow and justified.
 
@@ -140,7 +140,7 @@ Rules:
 
 TCBasic may document Tailwind CLI, PostCSS, Vite, standalone tooling, and host-framework adapters because adopters need that knowledge.
 
-Those tools are **adopter implementation options**, not SABOS Lib repository dependencies or build requirements.
+Those tools are **adopter implementation options**. They are not SABOS Lib repository dependencies or build requirements.
 
 See [`tooling.md`](tooling.md).
 

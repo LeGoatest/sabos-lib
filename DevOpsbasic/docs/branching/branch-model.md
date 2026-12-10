@@ -15,7 +15,7 @@
 - workflow definitions and operational policy;
 - project metadata and other non-runtime control material.
 
-`main` MUST NOT be interpreted as production merely because it is the GitHub default branch or because a manually dispatched deployment workflow is defined there.
+`main` MUST NOT be interpreted as production merely because it is the GitHub default branch or hosts a manually dispatched deployment workflow.
 
 ### `dev` — current development
 
@@ -64,7 +64,7 @@ dev runtime source → development server
 
 Likewise a production workflow MAY live on `main` while explicitly deploying only `prod`.
 
-The deployment source MUST be explicit and auditable. The workflow's location or default branch MUST NOT implicitly select the runtime source.
+The deployment source MUST be explicit and auditable. The workflow location or default branch MUST NOT implicitly select the runtime source.
 
 ## Production gate
 

@@ -6,7 +6,7 @@
 
 ## Requirement
 
-README claims that a user may rely on MUST be supported by repository/project evidence and MUST remain synchronized with the implementation or authoritative project record.
+README claims that a user may rely on MUST have repository or project evidence. These claims MUST remain synchronized with the implementation or authoritative project record.
 
 This includes, where applicable:
 
@@ -45,4 +45,4 @@ Where practical:
 
 ## Exceptions
 
-Clearly labeled examples/placeholders may exist in [`../../templates/README-template.md`](../../templates/README-template.md), but template placeholders MUST be removed or replaced with verified project facts before publication.
+Clearly labeled examples and placeholders may exist in [`../../templates/README-template.md`](../../templates/README-template.md), but template placeholders MUST be removed or replaced with verified project facts before publication.

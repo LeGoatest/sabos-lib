@@ -4,6 +4,10 @@ All notable changes to DBbasic are tracked here. The research record remains inf
 
 ## [Unreleased]
 
+### Changed
+
+- Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.
+
 ### Added
 
 - Initial governed relational-database knowledge system for single websites, multiuser applications, and multitenant web platforms.
