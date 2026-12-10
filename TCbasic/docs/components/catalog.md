@@ -1,8 +1,8 @@
 # Component Catalog
 
-> **System index:** [`components/README.md`](components/README.md)  
-> **Contract framework:** [`components/component-contracts.md`](components/component-contracts.md)  
-> **Accessibility boundary:** [`components/accessibility.md`](components/accessibility.md)
+> **System index:** [`README.md`](README.md)  
+> **Contract framework:** [`component-contracts.md`](component-contracts.md)  
+> **Accessibility boundary:** [`accessibility.md`](accessibility.md)
 
 Every public component has a base class, optional variants, supported states, an HTML contract, token dependencies, and versioning status.
 
@@ -101,7 +101,7 @@ Patterns define a composition, not page ownership. Content order must remain log
 
 State classes include `.is-loading`, `.is-disabled`, `.is-empty`, `.has-error`, `.is-error`, and `.is-success`. Prefer native attributes when available; state classes supplement rather than replace `disabled`, `aria-busy`, `aria-invalid`, and semantic status messages.
 
-See [`components/variants-and-states.md`](components/variants-and-states.md).
+See [`variants-and-states.md`](variants-and-states.md).
 
 ## Stability rule
 

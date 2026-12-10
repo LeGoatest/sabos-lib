@@ -6,6 +6,10 @@ The historical entries below preserve the framework's earlier package-oriented d
 
 ## [Unreleased]
 
+### Fixed
+
+- Corrected four component catalog links and recorded the remaining active documentation link audit.
+
 ### Added
 
 - Added optional section-banding styling guidance using the existing `.layout-section`, `.layout-section-muted`, semantic surface roles, and adopter-owned media treatment; no new CSS or token API.

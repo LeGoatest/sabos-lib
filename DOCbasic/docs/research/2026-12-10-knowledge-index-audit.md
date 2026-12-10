@@ -34,3 +34,15 @@ At baseline `86cf0e70d2d76cd3e47c11fa2d562774fe84a09b`, checked all 22 active no
 ## WDBASIC active guidance follow-up
 
 Checked all 53 active non-index WDBASIC documentation files outside research, historical references, examples and templates. Corrected 53 stale local-link occurrences across 15 documents. The affected areas include accessibility, security, standards, authoring, components, design tokens, experience profiles and Tailwind integration. Rechecked the current canonical security contract and Tailwind reference before redirecting links. Also corrected the obsolete target of the root Tailwind compatibility pointer. No substantive requirements were rewritten.
+
+## Remaining active documentation pass
+
+Checked 60 active non-index Markdown files across DBbasic (13), DevOpsbasic (5), READMEbasic (4), SCAFbasic (14) and TCBasic (24), plus 25 repository/governance/contribution files. The only missing local targets in these groups were four same-directory references in the TCBasic component catalog; corrected all four.
+
+The current pass therefore covers 88 README files and 160 non-index active documents, excluding DOCbasic's own newly authored non-index records, handovers, changelogs, historical/research collections, templates and examples (some repository-level research and contribution records were also included). Including the prior agent audit, all 79 AGENTS.md files were previously checked. These are structural review counts, not counts of full semantic certifications.
+
+The remaining work is targeted semantic review of actual requirements and evidence, including machine-readable projections beyond the reviewed entrypoint and evidence records, and local links in excluded material. Do not recast historical source wording as current guidance. Full external prose, runtime and schema checks remain unperformed against a complete checkout.
+
+## Machine entrypoint and evidence spot check
+
+Inspected eight WDBASIC and SEObasic machine records: the manifests, standards, evidence sources and evidence mappings. Checked 138 path references matched by the path scan and 18 evidence source ID occurrences; no unresolved targets were found. This is not full YAML schema or transitive rule validation.
