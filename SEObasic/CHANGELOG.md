@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Corrected the measurement-contract parent authority link to the current invariants router.
+
 ### Added
 
 - `docs/surfaces/owned-web/technical/google-sitelinks.md` recording Google organic sitelink automation, reusable technical/navigation audits, and the distinction from breadcrumb results and the retired sitelinks search box (reviewed 2026-11-21).

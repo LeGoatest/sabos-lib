@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Repaired stale core-invariant, standards, changelog and local scope references in eight nested agent instruction files. Existing obligations are unchanged.
+
 ### Added
 
 - Documented optional section banding / visual rhythm as an experience-composition pattern, with a source-linked machine projection and no universal section order, background palette, or parallax requirement.

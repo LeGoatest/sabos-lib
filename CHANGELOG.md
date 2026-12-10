@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Reduced persistent root agent context by extracting scoped subsystem routing; corrected 15 stale nested agent instruction link occurrences and recorded the audit.
+
 - Corrected obsolete SEObasic root navigation links and the READMEbasic template reference identified during the DOCbasic entrypoint audit.
 
 ### Added

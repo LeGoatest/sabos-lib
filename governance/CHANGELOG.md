@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Moved detailed subsystem routing from root AGENTS.md to subsystem-routing.md without changing its instructions or authority.
+
 ### Added
 
 - Adopted DOCbasic as the eighth knowledge system for technical writing and documentation integrity; added scoped governance routing, profile and evidence records, rule projection and validation guidance without changing existing subject contracts or deployment workflows.

@@ -13,6 +13,7 @@ governance/
     ├── AGENTS.md
     ├── authority.md
     ├── invariants.md
+    ├── subsystem-routing.md
     ├── knowledge-system-model.md
     ├── change-control.md
     ├── validation.md
@@ -77,6 +78,10 @@ Defines instruction hierarchy, human authority, subsystem ownership, and the lim
 
 ### [`invariants.md`](invariants.md)
 Defines repository-wide truths that ordinary implementation work must preserve.
+
+### [`subsystem-routing.md`](subsystem-routing.md)
+
+Preserves the detailed required reading routes for each subsystem. Retrieve only the applicable section.
 
 ### [`knowledge-system-model.md`](knowledge-system-model.md)
 Defines how the `*basic` systems preserve practitioner experience, explicit positions/bias, contracts, industry practice, standards, platform guidance, research, references, examples, glossaries, subject artifacts, local agent authority, and changelog history without flattening their source or authority.

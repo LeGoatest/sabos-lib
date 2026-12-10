@@ -6,6 +6,8 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Fixed
 
+- Audited all 79 existing AGENTS.md files for local link targets and recorded the migration findings.
+
 - Recorded the initial cross-system documentation audit and corrected stale root navigation references.
 
 ### Added

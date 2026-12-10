@@ -1,7 +1,7 @@
 # SEObasic Measurement Contract Agent Instructions
 
 > **Scope:** `SEObasic/docs/measurement/contracts/`  
-> **Parent authority:** [`../AGENTS.md`](../AGENTS.md) and [`../../contracts/AGENTS.md`](../../contracts/AGENTS.md)
+> **Parent authority:** [`../AGENTS.md`](../AGENTS.md) and [`../../invariants/AGENTS.md`](../../invariants/AGENTS.md)
 
 Measurement contracts are binding semantic/data obligations.
 
