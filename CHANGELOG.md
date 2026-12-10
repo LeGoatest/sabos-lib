@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Corrected 53 stale local link occurrences in 15 WDBASIC guidance and contract documents; repaired the repository Tailwind compatibility pointer.
+
 - Corrected 44 stale local link occurrences across eleven SEObasic technical guidance files; preserved canonical content and requirements.
 
 - Corrected 37 stale link occurrences across eight active knowledge indexes after reviewing all 88 README.md files.

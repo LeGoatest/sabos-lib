@@ -30,3 +30,7 @@ The agent instructions, selected contracts, and all README files now have target
 ## SEObasic active guidance follow-up
 
 At baseline `86cf0e70d2d76cd3e47c11fa2d562774fe84a09b`, checked all 22 active non-index SEObasic documentation files outside research, historical references, examples and templates. Corrected 44 stale local link occurrences across eleven files. All replacements point to verified current repository paths. The T.E.S.T.I.N.G. philosophy and other substantive content were preserved. This is a link-target audit, not a semantic or external-source recertification.
+
+## WDBASIC active guidance follow-up
+
+Checked all 53 active non-index WDBASIC documentation files outside research, historical references, examples and templates. Corrected 53 stale local-link occurrences across 15 documents. The affected areas include accessibility, security, standards, authoring, components, design tokens, experience profiles and Tailwind integration. Rechecked the current canonical security contract and Tailwind reference before redirecting links. Also corrected the obsolete target of the root Tailwind compatibility pointer. No substantive requirements were rewritten.

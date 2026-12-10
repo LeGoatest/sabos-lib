@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Corrected 53 stale local link occurrences in 15 WDBASIC guidance and contract documents; repaired the repository Tailwind compatibility pointer.
+
 - Corrected six stale references in the glossary and practitioner-position indexes to the current authoritative successors.
 
 - Repaired stale core-invariant, standards, changelog and local scope references in eight nested agent instruction files. Existing obligations are unchanged.
