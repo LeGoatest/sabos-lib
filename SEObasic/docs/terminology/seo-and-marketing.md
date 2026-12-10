@@ -3,7 +3,7 @@
 > **Status:** Informative
 
 ## AEO — Answer Engine Optimization
-A scoped industry term for work intended to improve how a source is discovered, understood, selected, represented, or cited in answer-oriented experiences. AEO is not a universal web standard or a single cross-platform ranking system. See [`../discovery/answer-engine-optimization.md`](../discovery/answer-engine-optimization.md).
+A scoped industry term for work intended to improve how a source is discovered, understood, selected, represented, or cited in answer-oriented experiences. AEO is not a universal web standard or a single cross-platform ranking system. See [`../strategies/answer-discovery/answer-engine-optimization.md`](../strategies/answer-discovery/answer-engine-optimization.md).
 
 ## AI search
 A broad industry term for search/discovery experiences that use AI techniques in retrieval, ranking, synthesis, query expansion, answer generation, or interaction. The term does not identify one platform architecture or measurement model by itself.
@@ -30,7 +30,7 @@ A defined action that matters to the business or campaign, such as a qualified c
 A distinct concept, person, organization, service, place, project, product, or other identifiable subject represented consistently across content or structured relationships.
 
 ## GEO — Generative Engine Optimization
-A research/industry term for optimizing content visibility, source selection, citation, representation, or influence in generative-engine responses. The term was formalized in the KDD 2024 paper *GEO: Generative Engine Optimization*. GEO does not imply that Google, ChatGPT, Bing/Copilot, Perplexity, or other systems share a universal ranking formula. See [`../discovery/generative-engine-optimization.md`](../discovery/generative-engine-optimization.md).
+A research/industry term for optimizing content visibility, source selection, citation, representation, or influence in generative-engine responses. The term was formalized in the KDD 2024 paper *GEO: Generative Engine Optimization*. GEO does not imply that Google, ChatGPT, Bing/Copilot, Perplexity, or other systems share a universal ranking formula. See [`../strategies/answer-discovery/generative-engine-optimization.md`](../strategies/answer-discovery/generative-engine-optimization.md).
 
 ## Generative engine
 A system that uses generative models to synthesize responses from retrieved, indexed, parametric, structured, or other information sources. The exact retrieval/citation architecture is platform-specific.
@@ -72,7 +72,7 @@ A generation architecture in which a model is supplied with retrieved external i
 Machine-readable data describing entities/content and their relationships, such as Schema.org data serialized as JSON-LD. It must remain consistent with truthful visible content. Structured data support is platform-specific; vocabulary availability does not prove ranking or generative-answer use.
 
 ## T.E.S.T.I.N.G.
-The canonical SEObasic content/community philosophy defined in [`../content/testing-philosophy.md`](../content/testing-philosophy.md). Its letters and meanings must not be inferred from this glossary or replaced with another expansion.
+The canonical SEObasic content/community philosophy defined in [`../strategies/content/testing-philosophy.md`](../strategies/content/testing-philosophy.md). Its letters and meanings must not be inferred from this glossary or replaced with another expansion.
 
 ## Vanity metric
 A metric that may show activity or attention but does not by itself establish useful business or audience outcomes—for example raw impressions, follower counts, clicks, or AI citation counts when the actual goal is qualified leads, sales, trust, retention, accurate representation, or another result.

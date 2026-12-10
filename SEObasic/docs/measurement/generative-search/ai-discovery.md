@@ -4,7 +4,7 @@
 > **Scope:** AEO/GEO visibility, citations, answer presence, source selection, referrals and conversions across answer/generative search systems  
 > **Last reviewed:** 2026-08-14
 
-Read [`contracts/metric-semantics.md`](contracts/metric-semantics.md) before using these measurements in a report, tool or optimization claim. Research/platform claims are also governed by [`../contracts/evidence-classification.md`](../contracts/evidence-classification.md).
+Read [`../contracts/metric-semantics.md`](../contracts/metric-semantics.md) before using these measurements in a report, tool or optimization claim. Research/platform claims are also governed by [`../../invariants/evidence-classification.md`](../../invariants/evidence-classification.md).
 
 ## Core rule
 

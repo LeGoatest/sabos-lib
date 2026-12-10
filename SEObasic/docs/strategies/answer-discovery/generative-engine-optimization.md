@@ -14,7 +14,7 @@
 
 SEObasic uses GEO as a scoped term for **generative discovery and representation**, not as a claim that all generative systems share one optimization formula.
 
-Material platform/research claims in this document are governed by the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md).
+Material platform/research claims in this document are governed by the binding [`Evidence Classification Contract`](../../invariants/evidence-classification.md).
 
 ## Relationship to SEO
 
@@ -48,7 +48,7 @@ GEO can concern several distinct outcomes. These outcomes MUST NOT be collapsed 
 
 Can the platform technically access or consider the source under its documented rules?
 
-URL discovery, crawler/content access, indexing eligibility and retrieval eligibility are related but distinct states. See [`../technical/ai-discovery-controls.md`](../technical/ai-discovery-controls.md).
+URL discovery, crawler/content access, indexing eligibility and retrieval eligibility are related but distinct states. See [`../../surfaces/generative-search/ai-discovery-controls.md`](../../surfaces/generative-search/ai-discovery-controls.md).
 
 ### Source selection
 
@@ -72,7 +72,7 @@ A source can be retrieved without being cited, cited without materially supporti
 
 SEObasic MAY use source-influence/citation-absorption concepts in experiments only when the exact paper/tool methodology is preserved. Do not create a generic “citation absorption percentage.”
 
-See [`../measurement/ai-discovery.md`](../measurement/ai-discovery.md).
+See [`../../measurement/generative-search/ai-discovery.md`](../../measurement/generative-search/ai-discovery.md).
 
 ### Representation quality
 
@@ -82,7 +82,7 @@ When the system discusses an entity, service, product, place or organization, is
 
 Does generative discovery lead to useful visits, leads, sales, calls, bookings, subscriptions or other defined outcomes?
 
-These measurements are semantically separated by the binding [`Metric Semantics Contract`](../measurement/contracts/metric-semantics.md).
+These measurements are semantically separated by the binding [`Metric Semantics Contract`](../../measurement/contracts/metric-semantics.md).
 
 ## Research evidence
 
@@ -106,7 +106,7 @@ Subsequent research has examined:
 
 Controlled RAG/benchmark results MUST NOT be converted into production-platform ranking factors without production evidence supporting that generalization.
 
-The canonical research registry is [`../research/answer-generative-discovery.md`](../research/answer-generative-discovery.md).
+The canonical research registry is [`../../evidence/research/answer-generative-discovery.md`](../../evidence/research/answer-generative-discovery.md).
 
 ## Durable GEO practices
 
@@ -116,7 +116,7 @@ SEObasic treats these as defensible practices when they are useful to people and
 
 A source whose content cannot be accessed through a platform's applicable crawl/retrieval path cannot reliably contribute that content to retrieval-grounded responses.
 
-But URL discovery is not identical to page-content access. Different platforms use different crawlers and controls. See [`../technical/ai-discovery-controls.md`](../technical/ai-discovery-controls.md).
+But URL discovery is not identical to page-content access. Different platforms use different crawlers and controls. See [`../../surfaces/generative-search/ai-discovery-controls.md`](../../surfaces/generative-search/ai-discovery-controls.md).
 
 ### 2. Publish non-commodity first-party value
 
@@ -163,9 +163,9 @@ Clear entity naming, ownership, location, authorship, product/service relationsh
 
 Relevant domains:
 
-- [`../entities/`](../entities/README.md)
-- [`../local-search/`](../local-search/README.md)
-- [`../technical/structured-data.md`](../technical/structured-data.md)
+- [`../entities/`](../entity-relationships/README.md)
+- [`../local-search/`](../../surfaces/local-maps/README.md)
+- [`../../surfaces/owned-web/technical/structured-data.md`](../../surfaces/owned-web/technical/structured-data.md)
 
 Structured data must match visible content. Google currently states there is no special schema.org markup specifically required for its generative Search features.
 
@@ -216,7 +216,7 @@ Current Google guidance says:
 - inauthentic mentions are not a recommended tactic;
 - third-party tools do not have access to Google's internal ranking/AI systems.
 
-Canonical platform record: [`../standards/ai-search-platform-guidance.md`](../standards/ai-search-platform-guidance.md).
+Canonical platform record: [`../../evidence/platform-guidance/ai-search-platform-guidance.md`](../../evidence/platform-guidance/ai-search-platform-guidance.md).
 
 ### Microsoft Bing / Copilot
 
@@ -276,11 +276,11 @@ Every material GEO claim should preserve its real evidence status, including whe
 
 A paper's publication status, method scope and limitations must remain visible. If a preprint is subsequently peer-reviewed, update the publication classification rather than continuing to cite it as merely a preprint.
 
-See [`../contracts/evidence-classification.md`](../contracts/evidence-classification.md).
+See [`../../invariants/evidence-classification.md`](../../invariants/evidence-classification.md).
 
 ## Research and source registry
 
-Use [`../research/answer-generative-discovery.md`](../research/answer-generative-discovery.md) for:
+Use [`../../evidence/research/answer-generative-discovery.md`](../../evidence/research/answer-generative-discovery.md) for:
 
 - peer-reviewed conference papers;
 - arXiv/preprint research;

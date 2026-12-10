@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Fixed
 
+- Corrected 44 stale local link occurrences across eleven SEObasic technical guidance files; preserved canonical content and requirements.
+
 - Corrected 31 stale cross-domain navigation references in six active knowledge indexes after the previous domain reorganization.
 
 - Corrected the measurement-contract parent authority link to the current invariants router.

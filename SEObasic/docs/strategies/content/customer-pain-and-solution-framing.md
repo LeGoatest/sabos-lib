@@ -3,7 +3,7 @@
 > **Status:** Current SEObasic content/application guidance  
 > **Scope:** Customer pain points, problem framing, PAS-style copy structure, service/landing-page messaging, and conversion-oriented content  
 > **Knowledge type:** Industry copywriting pattern plus SEObasic application guidance; not a Google ranking rule or binding cross-domain contract  
-> **Related contract:** [`../contracts/truth-and-evidence.md`](../contracts/truth-and-evidence.md)
+> **Related contract:** [`../../invariants/truth-and-evidence.md`](../../invariants/truth-and-evidence.md)
 
 Customer-focused content should begin from a real condition, friction, risk, unmet need, or desired outcome that the intended audience actually recognizes.
 
@@ -86,7 +86,7 @@ Do not:
 - manufacture fear around health, safety, finance, legal exposure, or property damage;
 - repeatedly paraphrase the same consequence merely to make the page longer.
 
-The [`Truth and Evidence Contract`](../contracts/truth-and-evidence.md) controls material claims.
+The [`Truth and Evidence Contract`](../../invariants/truth-and-evidence.md) controls material claims.
 
 ## 3. Solution
 
@@ -160,7 +160,7 @@ Search-relevant terminology should emerge from accurate coverage of real problem
 
 Do not create several paragraphs that restate the same pain point using slightly different keyword phrases.
 
-See [`../websites/keyword-use.md`](../websites/keyword-use.md).
+See [`../on-page/keyword-use.md`](../on-page/keyword-use.md).
 
 ### One meaningful idea per section
 
@@ -241,7 +241,7 @@ Customer-pain framing should serve the visitor first. It is not a technique for 
 
 A well-supported problem/solution page may also provide opportunities to demonstrate real experience, expertise, process transparency, authorship, and evidence. Those qualities can align with Google's E-E-A-T and people-first guidance, but PAS itself is not a Google ranking factor or Google requirement.
 
-See [`../standards/google-eeat-and-helpful-content.md`](../standards/google-eeat-and-helpful-content.md).
+See [`../../evidence/platform-guidance/google-eeat-and-helpful-content.md`](../../evidence/platform-guidance/google-eeat-and-helpful-content.md).
 
 ## Review questions
 

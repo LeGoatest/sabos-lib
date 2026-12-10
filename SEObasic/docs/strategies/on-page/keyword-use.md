@@ -19,7 +19,7 @@ keywords in meaningful page content
     = current descriptive language used to communicate topic and intent
 ```
 
-See [`../technical/metadata.md`](../technical/metadata.md) for the consumer-specific status of `<meta name="keywords">`.
+See [`../../surfaces/owned-web/technical/metadata.md`](../../surfaces/owned-web/technical/metadata.md) for the consumer-specific status of `<meta name="keywords">`.
 
 Google Search Essentials recommends using words people would use to look for content and placing those words in prominent, descriptive locations such as the title, main heading, alt text, and link text.
 
@@ -51,7 +51,7 @@ Use page-specific language that accurately identifies the subject.
 
 The `<title>` element is both document metadata and an important source Google may use when generating a search-result title link. It should be descriptive rather than stuffed with variations.
 
-See [`../technical/metadata.md`](../technical/metadata.md) for the metadata contract.
+See [`../../surfaces/owned-web/technical/metadata.md`](../../surfaces/owned-web/technical/metadata.md) for the metadata contract.
 
 ### Main heading (`<h1>`)
 
@@ -204,7 +204,7 @@ Do not recreate the old meta-keywords concept by treating every visible field as
 
 Current Google-facing claims in this document should be checked against official Google Search Central documentation when platform behavior changes.
 
-Claims about whether a particular placement is a ranking factor, signal, eligibility requirement, or merely useful descriptive practice must preserve their actual evidence class under the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md).
+Claims about whether a particular placement is a ranking factor, signal, eligibility requirement, or merely useful descriptive practice must preserve their actual evidence class under the binding [`Evidence Classification Contract`](../../invariants/evidence-classification.md).
 
 Primary references:
 

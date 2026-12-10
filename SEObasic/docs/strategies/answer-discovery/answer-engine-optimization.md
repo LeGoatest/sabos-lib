@@ -12,7 +12,7 @@ AEO may include traditional search answer surfaces, AI-assisted search, conversa
 
 AEO is **not a formal web standard** and does not imply a universal ranking algorithm shared by every answer engine.
 
-Material claims in this document are governed by the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md).
+Material claims in this document are governed by the binding [`Evidence Classification Contract`](../../invariants/evidence-classification.md).
 
 ## Relationship to SEO
 
@@ -104,10 +104,10 @@ Answer systems benefit from sources that accurately identify the subjects and re
 
 Relevant SEObasic knowledge includes:
 
-- [`../entities/`](../entities/README.md)
-- [`../technical/structured-data.md`](../technical/structured-data.md)
-- [`../local-search/`](../local-search/README.md)
-- [`../websites/keyword-use.md`](../websites/keyword-use.md)
+- [`../entities/`](../entity-relationships/README.md)
+- [`../../surfaces/owned-web/technical/structured-data.md`](../../surfaces/owned-web/technical/structured-data.md)
+- [`../local-search/`](../../surfaces/local-maps/README.md)
+- [`../on-page/keyword-use.md`](../on-page/keyword-use.md)
 
 Structured data can help supported search features and machine interpretation, but it must match visible content. Google currently states there is no special schema.org markup required specifically for AI Overviews or AI Mode.
 
@@ -115,7 +115,7 @@ Structured data can help supported search features and machine interpretation, b
 
 An answer system cannot reliably retrieve page content it cannot access through its applicable retrieval/crawl path, but **URL discovery and content access are not the same state**.
 
-Crawler and control behavior is platform-specific. See [`../technical/ai-discovery-controls.md`](../technical/ai-discovery-controls.md).
+Crawler and control behavior is platform-specific. See [`../../surfaces/generative-search/ai-discovery-controls.md`](../../surfaces/generative-search/ai-discovery-controls.md).
 
 For example:
 
@@ -160,7 +160,7 @@ Use the language people use to describe the subject naturally in titles, heading
 
 Do not use keyword density targets or `<meta name="keywords">` as AEO mechanisms. The `keywords` metadata name remains defined by HTML, but Google Search does not use it for web ranking.
 
-See [`../websites/keyword-use.md`](../websites/keyword-use.md) and [`../technical/metadata.md`](../technical/metadata.md).
+See [`../on-page/keyword-use.md`](../on-page/keyword-use.md) and [`../../surfaces/owned-web/technical/metadata.md`](../../surfaces/owned-web/technical/metadata.md).
 
 ## Anti-patterns and unsupported claims
 
@@ -195,7 +195,7 @@ AEO outcomes may include:
 
 These are different measurements. Do not label all of them “AEO rank.”
 
-The binding semantic separation lives in [`../measurement/contracts/metric-semantics.md`](../measurement/contracts/metric-semantics.md), with detailed guidance in [`../measurement/ai-discovery.md`](../measurement/ai-discovery.md).
+The binding semantic separation lives in [`../../measurement/contracts/metric-semantics.md`](../../measurement/contracts/metric-semantics.md), with detailed guidance in [`../../measurement/generative-search/ai-discovery.md`](../../measurement/generative-search/ai-discovery.md).
 
 ## Evidence boundary
 
@@ -217,9 +217,9 @@ A controlled RAG experiment does not become a production answer-engine ranking f
 
 See:
 
-- [`../contracts/evidence-classification.md`](../contracts/evidence-classification.md)
-- [`../standards/ai-search-platform-guidance.md`](../standards/ai-search-platform-guidance.md)
-- [`../research/answer-generative-discovery.md`](../research/answer-generative-discovery.md)
+- [`../../invariants/evidence-classification.md`](../../invariants/evidence-classification.md)
+- [`../../evidence/platform-guidance/ai-search-platform-guidance.md`](../../evidence/platform-guidance/ai-search-platform-guidance.md)
+- [`../../evidence/research/answer-generative-discovery.md`](../../evidence/research/answer-generative-discovery.md)
 
 ## Governing rule
 

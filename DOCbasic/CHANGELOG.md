@@ -6,6 +6,8 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Fixed
 
+- Corrected 44 stale local link occurrences across eleven SEObasic technical guidance files; preserved canonical content and requirements.
+
 - Recorded the full README/index local-link audit and corrected stale canonical navigation references.
 
 - Clarified BCP 14 keyword interpretation without weakening existing domain-specific or ordinary-language requirements; recorded the targeted contract and governance link review.

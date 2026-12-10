@@ -26,3 +26,7 @@ All modified indexes are checked against the proposed repository tree before com
 ## Continuation
 
 The agent instructions, selected contracts, and all README files now have targeted structural review records. Continue with active non-index technical guidance and machine-readable source references; preserve historical material. A full prose and semantic audit remains open.
+
+## SEObasic active guidance follow-up
+
+At baseline `86cf0e70d2d76cd3e47c11fa2d562774fe84a09b`, checked all 22 active non-index SEObasic documentation files outside research, historical references, examples and templates. Corrected 44 stale local link occurrences across eleven files. All replacements point to verified current repository paths. The T.E.S.T.I.N.G. philosophy and other substantive content were preserved. This is a link-target audit, not a semantic or external-source recertification.

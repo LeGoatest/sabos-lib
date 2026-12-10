@@ -6,7 +6,7 @@
 
 Metadata must be classified by the system that defines or consumes it. Not every element in `<head>` is an SEO ranking signal, and a historically familiar tag must not be treated as current for a particular search purpose merely because the underlying HTML syntax remains valid.
 
-Read the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md) before assigning `legacy`, `unused`, `obsolete`, or other broad support labels.
+Read the binding [`Evidence Classification Contract`](../../../invariants/evidence-classification.md) before assigning `legacy`, `unused`, `obsolete`, or other broad support labels.
 
 ## Status model
 

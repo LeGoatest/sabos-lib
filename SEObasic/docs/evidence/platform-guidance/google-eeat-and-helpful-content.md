@@ -73,7 +73,7 @@ Potential supporting evidence can include:
 - recognized professional participation;
 - a consistent body of useful first-party work.
 
-Self-declared authority is not independent evidence. Claims such as “industry leader,” “top expert,” or similar statements remain subject to the [`Truth and Evidence Contract`](../contracts/truth-and-evidence.md).
+Self-declared authority is not independent evidence. Claims such as “industry leader,” “top expert,” or similar statements remain subject to the [`Truth and Evidence Contract`](../../invariants/truth-and-evidence.md).
 
 ## Trustworthiness
 
@@ -125,7 +125,7 @@ real customer problem
 → useful next action
 ```
 
-This connects naturally to [`../content/customer-pain-and-solution-framing.md`](../content/customer-pain-and-solution-framing.md).
+This connects naturally to [`../../strategies/content/customer-pain-and-solution-framing.md`](../../strategies/content/customer-pain-and-solution-framing.md).
 
 Examples:
 
@@ -153,7 +153,7 @@ SEObasic rejects:
 
 ## Relationship to SEObasic contracts
 
-Google's E-E-A-T material is external platform guidance. SEObasic's [`Truth and Evidence Contract`](../contracts/truth-and-evidence.md) is separately binding.
+Google's E-E-A-T material is external platform guidance. SEObasic's [`Truth and Evidence Contract`](../../invariants/truth-and-evidence.md) is separately binding.
 
 ```text
 Google platform guidance

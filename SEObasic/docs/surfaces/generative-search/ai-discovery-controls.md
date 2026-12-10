@@ -6,7 +6,7 @@
 
 AI/search discovery controls are **platform-specific**. Do not treat one crawler name, robots rule or indexing path as a universal AI-discovery standard.
 
-Read the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md) when making platform-support claims.
+Read the binding [`Evidence Classification Contract`](../../invariants/evidence-classification.md) when making platform-support claims.
 
 ## Core distinction
 

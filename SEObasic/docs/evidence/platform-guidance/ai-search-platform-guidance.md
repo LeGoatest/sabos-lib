@@ -8,7 +8,7 @@ This document records **platform-owned guidance** separately from SEObasic pract
 
 Platform behavior changes quickly. Re-check the official source before treating any crawler, reporting field, indexing requirement or optimization recommendation as current.
 
-Claims in this registry are governed by the binding [`Evidence Classification Contract`](../contracts/evidence-classification.md): consumer, surface, purpose, source, and review date matter.
+Claims in this registry are governed by the binding [`Evidence Classification Contract`](../../invariants/evidence-classification.md): consumer, surface, purpose, source, and review date matter.
 
 ## Google Search
 

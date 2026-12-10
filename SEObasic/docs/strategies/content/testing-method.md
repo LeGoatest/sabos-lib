@@ -2,7 +2,7 @@
 
 The canonical T.E.S.T.I.N.G. philosophy is defined in [`testing-philosophy.md`](testing-philosophy.md). This document provides application guidance only and does not redefine the acronym.
 
-Historical applications and recovered prior uses are preserved under [`../references/testing-history.md`](../references/testing-history.md).
+Historical applications and recovered prior uses are preserved under [`../../evidence/historical-references/testing-history.md`](../../evidence/historical-references/testing-history.md).
 
 ## Holistic application
 
