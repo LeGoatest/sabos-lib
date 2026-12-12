@@ -1,0 +1,13 @@
+{
+  "name": "devopsbasic",
+  "version": "0.1.0",
+  "sources": {
+    "DevOpsbasic/docs/branching/branch-model.md": "d7f0e9f4e2f879e1c02469b93f1d31e4d040cb62",
+    "DevOpsbasic/AGENTS.md": "efb1496c5d301b52a99b0fab10a0c6c0309c6ee4",
+    "DevOpsbasic/README.md": "561f7640bc6472a956f4c5a08496ae18fb43e815",
+    "DevOpsbasic/docs/README.md": "6f8d46e7e14009c0fb73d41dc4d28fe4f78738e3",
+    "DevOpsbasic/docs/ci-cd/github-actions.md": "b1ca12bbf3b30e77c8b28a49d6177d412b31926d",
+    "DevOpsbasic/docs/deployment/cpanel-api.md": "5da626e5618659839faf3b686ef7caa1a7d4d3b6",
+    "DevOpsbasic/docs/deployment/post-deploy-validation.md": "0a461f9f6dfbb6d95a3c70e215bf458172c69b16"
+  }
+}

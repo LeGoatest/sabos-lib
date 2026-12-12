@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Added
 
+- Added portable skills for DevOpsbasic, SCAFbasic, DOCbasic and repository governance.
+
+
+### Added
+
 - Added portable skills for WDBASIC, TCBasic, SEObasic and READMEbasic.
 
 

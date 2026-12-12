@@ -1,0 +1,22 @@
+{
+  "name": "scafbasic",
+  "description": "Use for project scaffolding, system topology, module organization, MVC, DDD, directory boundaries, capability architecture and structural review.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Proposed structure review (not binding)",
+      "path": "SCAFbasic/docs/contracts/structure-review-proposal.md",
+      "start": "An adopting project may define these checks",
+      "end": "**Illustrative acceptance checklist**",
+      "status": "PROPOSED — not binding on SCAFbasic adopters until explicitly adopted."
+    }
+  ],
+  "references": [
+    "SCAFbasic/AGENTS.md",
+    "SCAFbasic/README.md",
+    "SCAFbasic/docs/README.md",
+    "SCAFbasic/docs/positions/architecture-selection.md",
+    "SCAFbasic/docs/selection/decision-guide.md",
+    "SCAFbasic/docs/structure/directory-conventions.md"
+  ]
+}

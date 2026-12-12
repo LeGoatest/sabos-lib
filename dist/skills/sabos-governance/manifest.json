@@ -1,0 +1,14 @@
+{
+  "name": "sabos-governance",
+  "version": "0.1.0",
+  "sources": {
+    "governance/operating-kernel.md": "d25b1344bcff661e017e4653c23a95d16a92107f",
+    "governance/AGENTS.md": "c8ad363954091c9f97fe55381fd68dbd6499af59",
+    "governance/README.md": "d7bbc47a4ae7fa3a97fd2665062db407b077412a",
+    "governance/authority.md": "556da72c7d8104cc66145fb44a093717d8a87356",
+    "governance/invariants.md": "b9887d2c7a596498ef7572fe17d4e70eb1564d42",
+    "governance/change-control.md": "67af63f905d780cef560e8adc53868c23d4776ff",
+    "governance/validation.md": "c567cac8447f9c6363a96a10ac9ca20d0cea9da8",
+    "governance/agent-operations/contracts/execution-verification.md": "77f5f5f6df0c95e79cd35d6cb724b4f56c0ee2a4"
+  }
+}

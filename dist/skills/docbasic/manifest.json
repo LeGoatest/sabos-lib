@@ -1,0 +1,13 @@
+{
+  "name": "docbasic",
+  "version": "0.1.0",
+  "sources": {
+    "DOCbasic/docs/contracts/documentation-integrity.md": "72203ef7d733bcf3ffb184ec826a9d32136c5ab7",
+    "DOCbasic/AGENTS.md": "425dff1d8838b9dc9ce2d859e30eece94502035c",
+    "DOCbasic/README.md": "088693ce80eaff5eb045599336be02a1afc7902a",
+    "DOCbasic/docs/README.md": "d282a75092387998fc4380f1356aa23786ac56c9",
+    "DOCbasic/docs/contracts/technical-writing.md": "0398cddfac4927949a6501c8ba0bbc2aabca6bb1",
+    "DOCbasic/docs/profiles/agent-instructions.md": "1adb9112429265e96c5ae3f25014b1a86124ba90",
+    "DOCbasic/validation/README.md": "d781c5dec5f1302d40e048fe7f9cd7aec6c03748"
+  }
+}

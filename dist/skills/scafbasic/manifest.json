@@ -1,0 +1,13 @@
+{
+  "name": "scafbasic",
+  "version": "0.1.0",
+  "sources": {
+    "SCAFbasic/docs/contracts/structure-review-proposal.md": "3a5b73bff4b40d600ce42fb22de5a1048916e69c",
+    "SCAFbasic/AGENTS.md": "d3801c34c99f70818cebba22a43e6028598680c6",
+    "SCAFbasic/README.md": "f8c999230f7e70a4b759465d1575d8d1f6e626db",
+    "SCAFbasic/docs/README.md": "e070b40d9175138b679d6f6a6bfb09a43af9d6dd",
+    "SCAFbasic/docs/positions/architecture-selection.md": "13725635bf285749da7a63509563adbfaa1152dd",
+    "SCAFbasic/docs/selection/decision-guide.md": "03fe606fc9fcb3c64a29d55a017f30c3dea37078",
+    "SCAFbasic/docs/structure/directory-conventions.md": "be8024774e673a1b366f2348f803fd64f6d9304a"
+  }
+}

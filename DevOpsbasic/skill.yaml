@@ -1,0 +1,22 @@
+{
+  "name": "devopsbasic",
+  "description": "Use for branch roles, promotion, CI/CD workflows, environment separation, cPanel deployment, release validation and rollback.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Branch and promotion contract (when adopted)",
+      "path": "DevOpsbasic/docs/branching/branch-model.md",
+      "start": "## Branch roles",
+      "end": null,
+      "status": "Binding DevOpsbasic contract when adopted"
+    }
+  ],
+  "references": [
+    "DevOpsbasic/AGENTS.md",
+    "DevOpsbasic/README.md",
+    "DevOpsbasic/docs/README.md",
+    "DevOpsbasic/docs/ci-cd/github-actions.md",
+    "DevOpsbasic/docs/deployment/cpanel-api.md",
+    "DevOpsbasic/docs/deployment/post-deploy-validation.md"
+  ]
+}

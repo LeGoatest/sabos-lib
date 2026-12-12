@@ -1,0 +1,22 @@
+{
+  "name": "docbasic",
+  "description": "Use for technical documentation, agent instructions, API documentation, terminology, controlled language, evidence and documentation validation.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Canonical requirements and guidance",
+      "path": "DOCbasic/docs/contracts/documentation-integrity.md",
+      "start": "## Requirements",
+      "end": "### DOC-INT-005",
+      "status": "Binding"
+    }
+  ],
+  "references": [
+    "DOCbasic/AGENTS.md",
+    "DOCbasic/README.md",
+    "DOCbasic/docs/README.md",
+    "DOCbasic/docs/contracts/technical-writing.md",
+    "DOCbasic/docs/profiles/agent-instructions.md",
+    "DOCbasic/validation/README.md"
+  ]
+}

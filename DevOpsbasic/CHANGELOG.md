@@ -6,6 +6,11 @@ All notable changes to DevOpsbasic are documented here.
 
 ### Added
 
+- Added a portable skill definition and generated distribution pack.
+
+
+### Added
+
 - Initial DevOpsbasic knowledge system.
 - Binding `main` / `dev` / `prod` branch-role model.
 - Explicit `dev → prod → production` promotion/deployment contract.

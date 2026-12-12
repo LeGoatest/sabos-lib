@@ -4,6 +4,11 @@ SCAFbasic changes are tracked here; repository-wide routing changes also appear 
 
 ## [Unreleased]
 
+### Added
+
+- Added a portable skill definition and generated distribution pack.
+
+
 ### Changed
 
 - Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.

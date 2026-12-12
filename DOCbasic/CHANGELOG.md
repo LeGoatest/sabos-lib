@@ -6,6 +6,11 @@ All notable DOCbasic changes follow [Keep a Changelog](https://keepachangelog.co
 
 ### Added
 
+- Added a portable skill definition and generated distribution pack.
+
+
+### Added
+
 - Added a cross-system vocabulary routing index without transferring subject authority.
 
 

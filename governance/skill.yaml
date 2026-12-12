@@ -1,0 +1,23 @@
+{
+  "name": "sabos-governance",
+  "description": "Use for SABOS repository authority, invariants, scope, governed mutations, agent context, task continuity and validation evidence.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Canonical requirements and guidance",
+      "path": "governance/operating-kernel.md",
+      "start": "**Preserve invariants.",
+      "end": "Read the [root instructions]",
+      "status": "Binding operational summary; full governance remains authoritative."
+    }
+  ],
+  "references": [
+    "governance/AGENTS.md",
+    "governance/README.md",
+    "governance/authority.md",
+    "governance/invariants.md",
+    "governance/change-control.md",
+    "governance/validation.md",
+    "governance/agent-operations/contracts/execution-verification.md"
+  ]
+}
