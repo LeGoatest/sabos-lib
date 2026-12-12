@@ -1,0 +1,21 @@
+{
+  "name": "tcbasic",
+  "description": "Use for Tailwind CSS v4 semantic architecture, token design, reusable classes, source detection, responsive CSS and reference stylesheet adoption.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Canonical requirements and guidance",
+      "path": "TCbasic/docs/architecture/rules.md",
+      "start": "## 3. Required layer order",
+      "end": "## 8. Source detection",
+      "status": "Highest-authority TCBasic architecture contract"
+    }
+  ],
+  "references": [
+    "TCbasic/AGENTS.md",
+    "TCbasic/README.md",
+    "TCbasic/docs/README.md",
+    "TCbasic/docs/architecture/source-detection.md",
+    "TCbasic/docs/architecture/tooling.md"
+  ]
+}

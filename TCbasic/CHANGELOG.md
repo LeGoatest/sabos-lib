@@ -6,6 +6,11 @@ The historical entries below preserve the framework's earlier package-oriented d
 
 ## [Unreleased]
 
+### Added
+
+- Added a portable skill definition and generated distribution pack.
+
+
 ### Fixed
 
 - Corrected four component catalog links and recorded the remaining active documentation link audit.

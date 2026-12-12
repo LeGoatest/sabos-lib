@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added a portable skill definition and generated distribution pack.
+
+
 ### Fixed
 
 - Quoted five comma-containing YAML values to preserve four complete glossary definitions and the sitelinks validation assertion after parsing.

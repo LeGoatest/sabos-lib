@@ -1,0 +1,15 @@
+{
+  "name": "seobasic",
+  "version": "0.1.0",
+  "sources": {
+    "SEObasic/docs/invariants/truth-and-evidence.md": "5d76134d50dc9e96db518fad20ece9513e35cd44",
+    "SEObasic/AGENTS.md": "7c78a87d4b4cf28704dc4be32e62d1b3858983b3",
+    "SEObasic/README.md": "fec2f624350252e71cfba8b3422ed52a8f8708d5",
+    "SEObasic/docs/README.md": "2885b631327a147f12df580c1713fa42e2ac61ba",
+    "SEObasic/docs/invariants/README.md": "d5b0826e1f9ce168f0c67a2678876f6b0e0b3da0",
+    "SEObasic/docs/invariants/channel-boundaries.md": "59e54ce03ee10ad793505606864757a901275b4c",
+    "SEObasic/docs/invariants/evidence-classification.md": "d446b4cf6287cdc9d2d4e2f6751cd6b3ec8980f5",
+    "SEObasic/docs/measurement/contracts/metric-semantics.md": "74a9cee96a1cbbcefc788c44ec2d9b541375a476",
+    "SEObasic/docs/strategies/content/testing-philosophy.md": "701140692cc0f561c43f21fc6664ff5fcdabe019"
+  }
+}

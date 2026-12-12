@@ -1,0 +1,21 @@
+{
+  "name": "readmebasic",
+  "description": "Use for authoring, reviewing and maintaining project READMEs, verifying commands, versions, links, badges, maturity and other project claims.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Canonical requirements and guidance",
+      "path": "READMEbasic/docs/contracts/readme-integrity.md",
+      "start": "## Requirement",
+      "end": "## Evidence basis",
+      "status": "Binding"
+    }
+  ],
+  "references": [
+    "READMEbasic/AGENTS.md",
+    "READMEbasic/README.md",
+    "READMEbasic/docs/README.md",
+    "READMEbasic/templates/README-template.md",
+    "READMEbasic/docs/profiles/README.md"
+  ]
+}

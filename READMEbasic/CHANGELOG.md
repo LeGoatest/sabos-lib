@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added a portable skill definition and generated distribution pack.
+
+
 ### Fixed
 
 - Corrected the README integrity contract's obsolete template link.

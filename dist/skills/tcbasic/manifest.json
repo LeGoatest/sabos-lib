@@ -1,0 +1,12 @@
+{
+  "name": "tcbasic",
+  "version": "0.1.0",
+  "sources": {
+    "TCbasic/docs/architecture/rules.md": "6ad9f2a101232e164230f48e38c5f9e4ddebfdb8",
+    "TCbasic/AGENTS.md": "b693eac54ad2dd0d7b90c1b0aa4e651bfc6fa68e",
+    "TCbasic/README.md": "5d94694029bac7b56810a2ef433604d3cf3d0a0c",
+    "TCbasic/docs/README.md": "53c6a96b2cd506142ba5bd38bb0404db0bac877f",
+    "TCbasic/docs/architecture/source-detection.md": "ef058047b78f60d96dd3c7361ecb87a6fe170843",
+    "TCbasic/docs/architecture/tooling.md": "e536639ac106b4367c37956f48d56485dd2556a9"
+  }
+}

@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added a portable skill definition and generated distribution pack.
+
+
 ### Fixed
 
 - Corrected 53 stale local link occurrences in 15 WDBASIC guidance and contract documents; repaired the repository Tailwind compatibility pointer.

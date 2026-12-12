@@ -1,0 +1,14 @@
+{
+  "name": "wdbasic",
+  "version": "0.1.0",
+  "sources": {
+    "Wdbasic/docs/core-invariants/contract.md": "791cae9c4d744135ba0afe907dc347fbca86b809",
+    "Wdbasic/AGENTS.md": "2ae174fdc9c74320050e927c03946208bf216bfc",
+    "Wdbasic/README.md": "c526e92434e1cb9d7e80a25ea1e374ddefb0ed0a",
+    "Wdbasic/docs/README.md": "1f6edf54b90bff5d5770305a1e25efce4c9ba66c",
+    "Wdbasic/docs/core-invariants/README.md": "97b8e723f4d932a75be598aa4919862c9c32a0ff",
+    "Wdbasic/docs/experience-evaluation/README.md": "d3d67a6feed127780ed2c779351f71176d75cfab",
+    "Wdbasic/docs/content-strategies/README.md": "0423c67c5b50c133575929fc607d699f38d8cd97",
+    "Wdbasic/docs/technology-profiles/README.md": "07cbd476ab2fd18704a8e5b354a22ce4e4dfbe1b"
+  }
+}

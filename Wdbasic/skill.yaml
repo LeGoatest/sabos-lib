@@ -1,0 +1,23 @@
+{
+  "name": "wdbasic",
+  "description": "Use for web architecture, HTML semantics, accessibility, security, privacy, HTTP integrity, resilience, content strategy and experience evaluation.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Canonical requirements and guidance",
+      "path": "Wdbasic/docs/core-invariants/contract.md",
+      "start": "## 1. Core obligations",
+      "end": "## 2. Architecture selection",
+      "status": "Binding router contract"
+    }
+  ],
+  "references": [
+    "Wdbasic/AGENTS.md",
+    "Wdbasic/README.md",
+    "Wdbasic/docs/README.md",
+    "Wdbasic/docs/core-invariants/README.md",
+    "Wdbasic/docs/experience-evaluation/README.md",
+    "Wdbasic/docs/content-strategies/README.md",
+    "Wdbasic/docs/technology-profiles/README.md"
+  ]
+}
