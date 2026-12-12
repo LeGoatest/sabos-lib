@@ -13,6 +13,16 @@ from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parents[1]
 MD = MarkdownIt("commonmark").enable("table")
+TEMPLATE_PLACEHOLDERS = {
+    "READMEbasic/templates/README-template.md": {
+        "CONTRIBUTING.md", "LICENSE", "architecture-doc", "canonical-doc-path", "path"
+    }
+}
+KIND_SCHEMAS = {
+    "rule_set": "rule-set", "profile": "profile", "page_type": "page-type",
+    "pattern": "pattern", "component": "component", "token_catalog": "token-catalog",
+    "vocabulary": "vocabulary", "evidence_sources": "evidence", "evidence_mappings": "evidence",
+}
 
 
 class UniqueLoader(yaml.SafeLoader):
@@ -56,6 +66,8 @@ def anchors(path):
 
 
 def local_reference(origin, value, report):
+    if value in TEMPLATE_PLACEHOLDERS.get(origin.relative_to(ROOT).as_posix(), set()):
+        return
     url = urlsplit(value)
     if url.scheme or url.netloc or value.startswith("/"):
         return
@@ -103,8 +115,10 @@ def main():
                     check_schema(record, json.loads((root / "schemas/manifest.schema.json").read_text()), path.relative_to(ROOT), errors)
                 elif path.name == "standard.yaml":
                     check_schema(record, {"type":"object","required":["spec_version","kind","id","authority_class","canonical_sources","authority"],"properties":{"kind":{"const":"standard_projection"},"canonical_sources":{"type":"array","minItems":1,"items":{"type":"string"}}}}, path.relative_to(ROOT), errors)
-                elif record.get("kind") == "rule_set":
-                    check_schema(record, json.loads((root / "schemas/rule-set.schema.json").read_text()), path.relative_to(ROOT), errors)
+                elif record.get("kind") in KIND_SCHEMAS:
+                    schema_path = root / "schemas" / (KIND_SCHEMAS[record["kind"]] + ".schema.json")
+                    if schema_path.is_file():
+                        check_schema(record, json.loads(schema_path.read_text()), path.relative_to(ROOT), errors)
                 for key, value in walk(record):
                     if value.startswith(("../", "./")):
                         local_reference(path, value, errors)
@@ -112,6 +126,10 @@ def main():
                         local_reference(path, value, errors)
             except Exception as exc:
                 errors.append(f"{path.relative_to(ROOT)}: {exc}")
+    doc_root = ROOT / "DOCbasic" / "agents"
+    check_schema(json.loads((doc_root / "rules.json").read_text()),
+                 json.loads((doc_root / "rules.schema.json").read_text()),
+                 "DOCbasic/agents/rules.json", errors)
     schema = json.loads((ROOT / "tooling/skills/schemas/skill.schema.json").read_text())
     for path in sorted(ROOT.glob("*/skill.yaml")):
         check_schema(json.loads(path.read_text()), schema, path.relative_to(ROOT), errors)

@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Repaired stale historical navigation targets, classified README template placeholders, extended schema checks and enabled strict link validation.
+
+
 ### Added
 
 - Added portable skills for DevOpsbasic, SCAFbasic, DOCbasic and repository governance.

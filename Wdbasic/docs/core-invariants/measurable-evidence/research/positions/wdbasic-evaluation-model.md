@@ -2,8 +2,8 @@
 
 > **Status:** Historical practitioner model — superseded for current evaluation  
 > **Reviewed:** 2026-08-14  
-> **Current model:** [`../experience-evaluation.md`](../experience-evaluation.md)  
-> **Core invariants:** [`../core-invariants.md`](../core-invariants.md)
+> **Current model:** [`../experience-evaluation.md`](../../../../experience-evaluation/README.md)  
+> **Core invariants:** [`../core-invariants.md`](../../../README.md)
 
 This document preserves the evolution of the WDBASIC evaluation model and records why the earlier additive score is no longer the current evaluation method.
 
@@ -79,7 +79,7 @@ Performance
 
 These dimensions should normally be reported as a vector/profile, not one total score.
 
-Current details live in [`../experience-evaluation.md`](../experience-evaluation.md).
+Current details live in [`../experience-evaluation.md`](../../../../experience-evaluation/README.md).
 
 ## 4. Historical PAS subscore
 
@@ -169,9 +169,9 @@ Its existence remains historically recorded, but no later formula may be retroac
 
 Use:
 
-- [`../core-invariants.md`](../core-invariants.md) for non-compensatory requirements;
-- [`../experience-evaluation.md`](../experience-evaluation.md) for current diagnostics;
-- [`../content-strategies/README.md`](../content-strategies/README.md) for intent-dependent content strategy;
-- [`../technology-profiles/README.md`](../technology-profiles/README.md) for implementation-specific rules.
+- [`../core-invariants.md`](../../../README.md) for non-compensatory requirements;
+- [`../experience-evaluation.md`](../../../../experience-evaluation/README.md) for current diagnostics;
+- [`../content-strategies/README.md`](../../../../content-strategies/README.md) for intent-dependent content strategy;
+- [`../technology-profiles/README.md`](../../../../technology-profiles/README.md) for implementation-specific rules.
 
 The full research trajectory remains in [`research-findings-2026-08-14.md`](research-findings-2026-08-14.md) and the adversarial corrections in [`adversarial-audit-2026-08-14.md`](adversarial-audit-2026-08-14.md).

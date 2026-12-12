@@ -2,7 +2,7 @@
 
 > **Status:** Practitioner position — conditional strategy, not universal page law  
 > **Reviewed:** 2026-08-14  
-> **Current strategy index:** [`../content-strategies/README.md`](../content-strategies/README.md)
+> **Current strategy index:** [`../content-strategies/README.md`](../../../../content-strategies/README.md)
 
 This position preserves WDBASIC's Problem–Agitate–Solution (PAS) research while incorporating the 2026-08-14 adversarial audit.
 
@@ -24,7 +24,7 @@ Do not force PAS when:
 - direct answer/offer/benefit communication better matches intent;
 - agitation would require manufactured urgency or exaggerated fear.
 
-WDBASIC now treats PAS as one strategy under [`../content-strategies/`](../content-strategies/README.md).
+WDBASIC now treats PAS as one strategy under [`../content-strategies/`](../../../../content-strategies/README.md).
 
 ## 2. Hardened PAS interpretation
 

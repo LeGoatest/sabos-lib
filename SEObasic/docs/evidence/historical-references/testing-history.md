@@ -15,7 +15,7 @@ There is one authoritative T.E.S.T.I.N.G. philosophy in SEObasic:
 - **N — Network responsibly**
 - **G — Gather content regularly**
 
-The exact wording supplied by the user is preserved verbatim in [`source-excerpts/2026-08-09-testing-method.md`](source-excerpts/2026-08-09-testing-method.md) and normatively in [`../content/testing-philosophy.md`](../content/testing-philosophy.md).
+The exact wording supplied by the user is preserved verbatim in [`source-excerpts/2026-08-09-testing-method.md`](source-excerpts/2026-08-09-testing-method.md) and normatively in [`../content/testing-philosophy.md`](../../strategies/content/testing-philosophy.md).
 
 Historical examples may specialize the philosophy for a business, creator, platform, or campaign, but they must not redefine its letters.
 

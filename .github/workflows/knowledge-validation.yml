@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install -r tooling/requirements.txt
-      - run: python tooling/validate.py
+      - run: python tooling/validate.py --strict-links
       - run: python DOCbasic/validation/check.py
         if: success() || failure()
       - run: python tooling/skills/generate.py --check

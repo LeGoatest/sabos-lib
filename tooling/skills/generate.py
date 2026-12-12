@@ -44,7 +44,7 @@ def render(spec):
     for section in spec["sections"]:
         path = section["path"]
         raw = contents[path].decode("utf-8").replace("\r\n", "\n")
-        if f'> **Status:** {section["status"]}' not in raw:
+        if f'> **Status:** {section["status"]}' not in [line.rstrip() for line in raw.splitlines()]:
             raise ValueError(f"Source status changed: {path}")
         start = raw.index(section["start"])
         end = raw.index(section["end"], start + len(section["start"])) if section["end"] is not None else len(raw)

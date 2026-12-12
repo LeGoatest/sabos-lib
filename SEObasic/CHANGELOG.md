@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Fixed
+
+- Repaired the canonical T.E.S.T.I.N.G. philosophy link in the preserved historical record.
+
+
 ### Added
 
 - Added a portable skill definition and generated distribution pack.
