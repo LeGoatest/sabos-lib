@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Added
 
+- Added structural machine-record and Markdown-link validation, a read-only knowledge-validation CI workflow, and a rollout checkpoint.
+
+
+### Added
+
 - Added a deterministic DBbasic skill pilot, source revision manifest and generation tooling.
 
 
