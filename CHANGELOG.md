@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added progressive governance routing, cross-system terminology routing, review metadata guidance and portable skill distribution governance.
+
+
 ### Fixed
 
 - Repaired five silently truncated SEObasic YAML scalar values and completed a controlled editorial pass across seven agent-operation contracts.

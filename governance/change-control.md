@@ -22,6 +22,10 @@ Examples of governed mutations include:
 - changing canonical source/generated-output relationships;
 - changing a user-established implementation convention that existing work depends on.
 
+## Additive knowledge and ordinary changes
+
+New evidence, dated research, examples and non-binding guidance can use ordinary scoped change review when they preserve existing contracts, terminology, authority and artifact roles. Additive edits are not automatically exempt: an addition that introduces or changes a binding obligation or otherwise crosses a mutation boundary remains governed. File placement alone does not decide authority.
+
 ## 2. Mutation trigger
 
 Before performing an unrequested governed mutation, the agent MUST stop implementation and provide:

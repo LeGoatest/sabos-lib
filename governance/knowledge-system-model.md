@@ -290,6 +290,8 @@ This prevents agents from erasing deliberate preferences merely because another 
 
 ## 13. Research discipline
 
+For new or materially reviewed time-sensitive material, record the actual review date and, where justified, a review-by date. Distinguish source publication date from review date. Expiry triggers review, not automatic invalidation. Record a contract version only when an actual version boundary exists; use source revision identifiers otherwise.
+
 Research records SHOULD distinguish:
 
 - source/citation;

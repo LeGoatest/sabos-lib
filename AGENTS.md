@@ -12,11 +12,11 @@ Agent preference is not authority.
 
 ## Read first
 
-For any repository change:
+For any repository change, apply this file and the [operating kernel](governance/operating-kernel.md). Retrieve the following as applicable:
 
-1. Read [`governance/README.md`](governance/README.md).
-2. Read [`governance/authority.md`](governance/authority.md).
-3. Read [`governance/invariants.md`](governance/invariants.md).
+1. Read [`governance/README.md`](governance/README.md) for governance structure or routing uncertainty.
+2. Read [`governance/authority.md`](governance/authority.md) when resolving authority, competing sources, or cross-system scope.
+3. Read [`governance/invariants.md`](governance/invariants.md) before material changes, potential mutations, or invariant uncertainty.
 4. For prior-state recovery, multi-phase/resumable work, approval/continuation semantics, material context uncertainty/freshness, or material agent execution/verification, read [`governance/agent-operations/README.md`](governance/agent-operations/README.md) and the applicable contracts, especially [`governance/agent-operations/contracts/execution-verification.md`](governance/agent-operations/contracts/execution-verification.md) for command/prerequisite/completion behavior.
 5. For `*basic` work, read [`governance/knowledge-system-model.md`](governance/knowledge-system-model.md).
 6. Read the affected subsystem `README.md` and `AGENTS.md`.

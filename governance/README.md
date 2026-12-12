@@ -70,6 +70,9 @@ Agent operations applies these primitives to context acquisition, freshness, tas
 
 ## Document map
 
+- [Operating kernel](operating-kernel.md) — compact progressive-loading entrypoint.
+- [Portable skill distribution](skill-distribution.md) — source authority and deterministic export.
+
 ### [`AGENTS.md`](AGENTS.md)
 Defines agent behavior for editing governance itself.
 

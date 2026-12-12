@@ -29,6 +29,7 @@
 ## Application
 
 - [Terminology](glossaries/technical-writing.md)
+- [Cross-system vocabulary index](glossaries/cross-system-index.md)
 - [Adoption guide](adoption.md)
 - [Initial entrypoint audit](research/2026-12-10-entrypoint-audit.md)
 - [Agent instruction audit and migration](research/2026-12-10-agent-instruction-audit.md)

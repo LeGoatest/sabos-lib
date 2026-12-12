@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Added operating kernel, scoped progressive routing, additive-knowledge clarification, review metadata guidance and portable skill distribution contract.
+
+
 ### Fixed
 
 - Moved detailed subsystem routing from root AGENTS.md to subsystem-routing.md without changing its instructions or authority.
