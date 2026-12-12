@@ -27,6 +27,10 @@ DBbasic is SABOS Lib's governed collection of database principles, practitioner 
 | Schema design/review checklist | [docs/checklists/database-review.md](docs/checklists/database-review.md) |
 | Executable illustrative SQLite schema | [examples/sqlite/README.md](examples/sqlite/README.md) |
 
+## Portable skill pilot
+
+The [generated DBbasic skill](../dist/skills/dbbasic/SKILL.md) projects selected canonical passages without adopting the schema integrity proposal. Its [definition](skill.yaml) and [generation rules](../governance/skill-distribution.md) govern the export.
+
 ## Guiding synthesis
 
 1. Represent independent facts as independent relations. Start with an authoritative, normalized OLTP model (usually 3NF/BCNF where suitable).

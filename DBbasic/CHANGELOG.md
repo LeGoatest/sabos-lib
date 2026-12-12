@@ -4,6 +4,11 @@ All notable changes to DBbasic are tracked here. The research record remains inf
 
 ## [Unreleased]
 
+### Added
+
+- Added a source-selected portable DBbasic skill pilot; preserved non-binding positions and proposed contract status.
+
+
 ### Changed
 
 - Applied targeted DOCbasic editorial guidance to contract prose without changing authority, scope or requirement strength.

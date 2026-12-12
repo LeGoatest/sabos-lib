@@ -8,6 +8,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/).
 
 ### Added
 
+- Added a deterministic DBbasic skill pilot, source revision manifest and generation tooling.
+
+
+### Added
+
 - Added progressive governance routing, cross-system terminology routing, review metadata guidance and portable skill distribution governance.
 
 

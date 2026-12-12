@@ -1,0 +1,39 @@
+{
+  "name": "dbbasic",
+  "description": "Use for relational database schema design and review, including tables, keys, constraints, indexes, migrations, tenant authorization, and engine selection.",
+  "version": "0.1.0",
+  "sections": [
+    {
+      "title": "Practitioner defaults (non-binding)",
+      "path": "DBbasic/docs/positions/relational-design.md",
+      "start": "| Topic | Preferred default | Qualification |",
+      "end": "A position may be intentionally revised",
+      "status": "Practitioner position (non-binding)"
+    },
+    {
+      "title": "Proposed schema requirements (not adopted)",
+      "path": "DBbasic/docs/contracts/schema-integrity.md",
+      "start": "A governed relational schema **would**:",
+      "end": "## Proposed validation evidence",
+      "status": "Proposed; NOT YET BINDING"
+    },
+    {
+      "title": "Voluntary review checklist",
+      "path": "DBbasic/docs/checklists/database-review.md",
+      "start": "## Data model",
+      "end": null,
+      "status": "Voluntary review aid; checkboxes are not adopted contractual MUSTs"
+    }
+  ],
+  "references": [
+    "DBbasic/AGENTS.md",
+    "DBbasic/docs/README.md",
+    "DBbasic/docs/security/tenancy-and-authorization.md",
+    "DBbasic/docs/modeling/relationships-and-history.md",
+    "DBbasic/docs/performance/indexes-and-concurrency.md",
+    "DBbasic/docs/operations/migrations-and-recovery.md",
+    "DBbasic/docs/patterns/anti-patterns.md",
+    "DBbasic/docs/engines/README.md",
+    "governance/authority.md"
+  ]
+}

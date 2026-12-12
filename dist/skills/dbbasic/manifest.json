@@ -1,0 +1,18 @@
+{
+  "name": "dbbasic",
+  "version": "0.1.0",
+  "sources": {
+    "DBbasic/docs/positions/relational-design.md": "3cbacac49a32b2953c578422a0c79235ca1d3dc7",
+    "DBbasic/docs/contracts/schema-integrity.md": "fc251a92a09670e85d619ec30e843021458f797d",
+    "DBbasic/docs/checklists/database-review.md": "3b7986553c279c6df6a355ec025ce4d95770cfb9",
+    "DBbasic/AGENTS.md": "cfc2fd3b4d6e329eeeb745dfad148d51b4e9acc0",
+    "DBbasic/docs/README.md": "c193bcd62c60a27884a4906e3689bf0fd4394e22",
+    "DBbasic/docs/security/tenancy-and-authorization.md": "6776ecbebdd02f30a42924c6f6bc1f2feb10ad31",
+    "DBbasic/docs/modeling/relationships-and-history.md": "67042ab4db54e138d8bbe65c228673f2dbf8a7ae",
+    "DBbasic/docs/performance/indexes-and-concurrency.md": "91f44729ab994dd3936bda4047a4b7b63033070b",
+    "DBbasic/docs/operations/migrations-and-recovery.md": "4152d62d36741b0e83ed201fc81b36e11ce8b243",
+    "DBbasic/docs/patterns/anti-patterns.md": "9a617a87fc2934f1b560b0158d6bd4c1fdd45838",
+    "DBbasic/docs/engines/README.md": "e60283cc0f67e5db16d208587145183ba398866d",
+    "governance/authority.md": "556da72c7d8104cc66145fb44a093717d8a87356"
+  }
+}
